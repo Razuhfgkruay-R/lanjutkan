@@ -1309,18 +1309,15 @@
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <!-- Kepala/wajah yang meleleh lemas di bagian bawah -->
             <path d="M5 11a7 7 0 0 1 14 0c0 2.5-1 3.8-1 5.5 0 1.4-1.1 2.5-2.5 2.5-1.1 0-1.8-.7-2.5-.7s-1.4 1.7-3 1.7-2.3-1.3-3-1.3-1.4.8-2.3.8C3.5 19.5 3 18.4 3 17c0-1.8 2-3.2 2-6z"></path>
-            <!-- Mata sayu pasrah -->
             <path d="M8.5 10.5c.6.8 1.6.8 2.2 0"></path>
             <path d="M13.3 10.5c.6.8 1.6.8 2.2 0"></path>
-            <!-- Mulut pasrah melengkung turun -->
             <path d="M9.5 15c1.3-.9 3.7-.9 5 0"></path>
           </svg>
         </div>
         <div class="brand-text">
           <h1>Latihan Matematika Lanjut XII</h1>
-          <p>48 Soal Kisi-Kisi Lengkap (No. 1&ndash;40) &bull; Acak Grup &amp; Opsi PG</p>
+          <p>39 Soal PSAS Matematika TL1 (No. 1&ndash;40, tanpa No. 12) &bull; Acak Soal &amp; Opsi PG</p>
         </div>
       </div>
 
@@ -1357,7 +1354,7 @@
     <div class="mobile-toolbar" id="mobileToolbar">
       <div class="mobile-progress-info">
         <div class="mobile-progress-top">
-          <span id="mobileAnsweredLabel">0 / 48 Terjawab</span>
+          <span id="mobileAnsweredLabel">0 / 39 Terjawab</span>
           <span id="mobilePercentLabel">0%</span>
         </div>
         <div class="mobile-progress-bar">
@@ -1384,7 +1381,7 @@
       <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
       <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan PSAS Matematika Lanjut</h2>
       <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
-        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau rumus, kunci jawaban, beserta pembahasan setiap soal, atau ulangi latihan dengan urutan grup soal dan pilihan acak baru.
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau rumus, kunci jawaban, beserta pembahasan setiap soal, atau ulangi latihan dengan urutan soal dan pilihan acak baru.
       </p>
 
       <div class="result-stats-row">
@@ -1426,8 +1423,8 @@
       <!-- Question Container -->
       <section class="card">
         <div class="question-meta">
-          <span class="badge" id="questionBadge">Soal 1 dari 48</span>
-          <span class="topic-tag" id="questionTopic">Geometri Analitik</span>
+          <span class="badge" id="questionBadge">Soal 1 dari 39</span>
+          <span class="topic-tag" id="questionTopic">Turunan Fungsi Aljabar</span>
         </div>
 
         <!-- Kotak Gambar Soal (Otomatis muncul jika properti img diisi) -->
@@ -1521,7 +1518,7 @@
             <div class="progress-fill" id="progressFill"></div>
           </div>
           <div class="stats-summary">
-            <span id="answeredLabel">0 / 48 Terjawab</span>
+            <span id="answeredLabel">0 / 39 Terjawab</span>
             <span id="percentLabel">0%</span>
           </div>
         </div>
@@ -1616,782 +1613,711 @@
       const nroot = (idx, expr) => `<span class="rad"><span class="rad-idx">${idx}</span><span class="rad-sign">&radic;</span><span class="rad-body">${expr}</span></span>`;
 
       /* =========================================================
-         BANK SOAL MATEMATIKA TINGKAT LANJUT XII (48 SOAL)
-         Sesuai Kisi-Kisi PSAS Ganjil 2026/2027 No. 1 s.d. 40
+         BANK 39 SOAL PSAS MATEMATIKA TL1 KELAS XII.6
+         (Nomor 1 s.d. 40, tanpa Nomor 12)
          ========================================================= */
       const questionGroups = [
-        /* GRUP KISI 1: Unsur-Unsur Parabola Puncak P(a,b) - Tabel Benar/Salah */
+        /* SOAL 1 */
         [
           {
-            topic: 'Parabola Puncak P(a,b) (Kisi 1)',
-            q: `Diketahui persamaan parabola ${m(`(<var>y</var> &minus; 2)<sup>2</sup> = 12(<var>x</var> + 3)`)} berpuncak di ${m(`<var>P</var>(<var>a</var>, <var>b</var>)`)}. Perhatikan tabel pernyataan mengenai unsur-unsur parabola berikut:<div class="bs-table-wrap"><table class="bs-table"><thead><tr><th>No.</th><th>Pernyataan Unsur Parabola</th></tr></thead><tbody><tr><td>1</td><td>Koordinat titik puncak parabola adalah ${m(`<var>P</var>(&minus;3, 2)`)}</td></tr><tr><td>2</td><td>Koordinat titik fokus parabola adalah ${m(`<var>F</var>(0, 2)`)}</td></tr><tr><td>3</td><td>Persamaan garis direktrisnya adalah ${m(`<var>x</var> = &minus;6`)}</td></tr><tr><td>4</td><td>Panjang latus rectumnya adalah ${m(`6`)} satuan panjang</td></tr></tbody></table></div>Susunan nilai kebenaran (Benar/Salah) dari pernyataan 1 sampai 4 secara berurutan adalah ....`,
+            topic: 'Turunan Fungsi Aljabar (Soal 1)',
+            q: `Turunan fungsi ${m(`<var>f</var>(<var>x</var>) = ${f('2', `3<var>x</var><sup>${f('2', '3')}</sup>`)} &minus; ${f('3', `<var>x</var><sup>${f('5', '2')}</sup>`)} + ${f('1', `4<var>x</var><sup>${f('3', '2')}</sup>`)}`)} adalah ${m(`<var>f</var>'(<var>x</var>) =`)} ....`,
             options: [
-              `Benar &ndash; Benar &ndash; Benar &ndash; Salah`,
-              `Benar &ndash; Benar &ndash; Salah &ndash; Benar`,
-              `Benar &ndash; Salah &ndash; Benar &ndash; Salah`,
-              `Salah &ndash; Benar &ndash; Benar &ndash; Salah`,
-              `Benar &ndash; Benar &ndash; Benar &ndash; Benar`
+              m(`&minus;${f('4', `9<var>x</var><sup>${f('5', '3')}</sup>`)} + ${f('15', `2<var>x</var><sup>${f('7', '2')}</sup>`)} &minus; ${f('3', `8<var>x</var><sup>${f('5', '2')}</sup>`)}`),
+              m(`${f('2', `3<var>x</var><sup>&minus;${f('1', '3')}</sup>`)} &minus; ${f('2', `<var>x</var><sup>${f('3', '2')}</sup>`)} + ${f('1', `6<var>x</var><sup>${f('1', '2')}</sup>`)}`),
+              m(`${f('1', '2')} &minus; ${f('2', '5')} + ${f('1', '3')}`),
+              m(`${f('4', `9<var>x</var><sup>${f('5', '3')}</sup>`)} &minus; ${f('15', `2<var>x</var><sup>${f('7', '2')}</sup>`)} + ${f('3', `8<var>x</var><sup>${f('5', '2')}</sup>`)}`),
+              m(`&minus;${f('4', `9<var>x</var><sup>${f('1', '3')}</sup>`)} + ${f('15', `2<var>x</var><sup>${f('3', '2')}</sup>`)} &minus; ${f('3', `8<var>x</var><sup>${f('1', '2')}</sup>`)}`)
             ],
             k: encodeKey(0),
-            formula: m(`(<var>y</var> &minus; <var>b</var>)<sup>2</sup> = 4<var>p</var>(<var>x</var> &minus; <var>a</var>) &nbsp;|&nbsp; Fokus (<var>a</var> + <var>p</var>, <var>b</var>) &nbsp;|&nbsp; Direktris <var>x</var> = <var>a</var> &minus; <var>p</var> &nbsp;|&nbsp; LR = |4<var>p</var>|`),
-            steps: `Dari persamaan diperoleh puncak ${m(`<var>P</var>(&minus;3, 2)`)} (<strong>Benar</strong>) dan ${m(`4<var>p</var> = 12 &rArr; <var>p</var> = 3`)}. Titik fokusnya ${m(`<var>F</var>(&minus;3 + 3, 2) = <var>F</var>(0, 2)`)} (<strong>Benar</strong>), garis direktrisnya ${m(`<var>x</var> = &minus;3 &minus; 3 = &minus;6`)} (<strong>Benar</strong>), dan panjang latus rectumnya ${m(`|4<var>p</var>| = 12`)} bukan 6 (<strong>Salah</strong>).`
+            formula: m(`${f('1', '<var>x</var><sup><var>n</var></sup>')} = <var>x</var><sup>&minus;<var>n</var></sup> &nbsp;|&nbsp; (<var>ax</var><sup><var>n</var></sup>)' = <var>a</var> &middot; <var>n</var> &middot; <var>x</var><sup><var>n</var>&minus;1</sup>`),
+            steps: `Ubah ke pangkat negatif: ${m(`<var>f</var>(<var>x</var>) = ${f('2', '3')}<var>x</var><sup>&minus;2/3</sup> &minus; 3<var>x</var><sup>&minus;5/2</sup> + ${f('1', '4')}<var>x</var><sup>&minus;3/2</sup>`)}. Turunkan tiap suku sehingga didapat ${m(`<var>f</var>'(<var>x</var>) = &minus;${f('4', '9<var>x</var><sup>5/3</sup>')} + ${f('15', '2<var>x</var><sup>7/2</sup>')} &minus; ${f('3', '8<var>x</var><sup>5/2</sup>')}`)}.`
           }
         ],
 
-        /* GRUP KISI 2: Unsur-Unsur Hiperbola Pusat (0,0) */
+        /* SOAL 2 */
         [
           {
-            topic: 'Hiperbola Pusat (0,0) (Kisi 2)',
-            q: `Diketahui hiperbola dengan persamaan ${m(`3<var>y</var><sup>2</sup> &minus; 4<var>x</var><sup>2</sup> &minus; 144 = 0`)} berpusat di ${m(`<var>O</var>(0, 0)`)} serta memiliki titik fokus (${m(`<var>F</var><sub>1</sub>`)} dan ${m(`<var>F</var><sub>2</sub>`)}) dan titik puncak (${m(`<var>A</var>`)} dan ${m(`<var>B</var>`)}). Perhatikan pernyataan berikut:<div class="statement-list"><div class="statement-row"><span class="statement-roman">I.</span><span>Persamaan garis direktrisnya adalah ${m(`<var>y</var> = ${f('8', '7')}${sqrt('21')}`)} dan ${m(`<var>y</var> = &minus;${f('7', '8')}${sqrt('21')}`)}</span></div><div class="statement-row"><span class="statement-roman">II.</span><span>Titik ${m(`<var>F</var><sub>1</sub>(0, 2${sqrt('21')})`)} dan ${m(`<var>F</var><sub>2</sub>(0, &minus;2${sqrt('21')})`)} serta titik ${m(`<var>A</var>(0, 4${sqrt('3')})`)} dan ${m(`<var>B</var>(0, &minus;4${sqrt('3')})`)}</span></div><div class="statement-row"><span class="statement-roman">III.</span><span>Panjang sumbu nyata ${m(`<var>AB</var> = &minus;8${sqrt('3')}`)} dan sumbu imajiner ${m(`<var>CD</var> = 12`)}</span></div><div class="statement-row"><span class="statement-roman">IV.</span><span>Asimtotnya adalah ${m(`<var>y</var> = ${f(`2${sqrt('3')}`, '3')}<var>x</var>`)} atau ${m(`<var>y</var> = &minus;${f(`2${sqrt('3')}`, '3')}<var>x</var>`)}</span></div><div class="statement-row"><span class="statement-roman">V.</span><span>Panjang latus rectum ${m(`<var>LR</var> = 6${sqrt('3')}`)} dan nilai eksentrisitas hiperbolanya ${m(`${f('1', '2')}${sqrt('7')}`)}</span></div></div><br/>Pernyataan-pernyataan tersebut yang benar adalah ....`,
+            topic: 'Garis Singgung Trigonometri (Soal 2)',
+            q: `Salah satu persamaan garis singgung kurva ${m(`<var>y</var> = cos<sup>2</sup>(<var>x</var> + 10&deg;)`)} pada interval ${m(`0&deg; &lt; <var>x</var> &lt; 180&deg;`)} yang sejajar dengan ${m(`3<var>x</var> &minus; 6<var>y</var> &minus; 1 = 0`)} adalah .... (${m(`cos 165&deg; = &minus;0,965`)}, ${m(`cos 105&deg; = &minus;0,258`)})`,
             options: [
-              `II, IV, dan V`,
-              `I, II, dan IV`,
-              `I, III, dan V`,
-              `II, III, dan IV`,
-              `III, IV, dan V`
+              m(`<var>x</var> &minus; 2<var>y</var> + 1,86 &minus; 155&deg; = 0`),
+              m(`<var>x</var> &minus; 2<var>y</var> + 0,14 + 105&deg; = 0`),
+              m(`2<var>x</var> &minus; <var>y</var> + 0,14 + 105&deg; = 0`),
+              m(`<var>x</var> + 2<var>y</var> &minus; 0,14 &minus; 155&deg; = 0`),
+              m(`2<var>x</var> + <var>y</var> + 1,86 + 105&deg; = 0`)
             ],
             k: encodeKey(0),
-            formula: m(`${f('<var>y</var><sup>2</sup>', '<var>a</var><sup>2</sup>')} &minus; ${f('<var>x</var><sup>2</sup>', '<var>b</var><sup>2</sup>')} = 1 &nbsp;|&nbsp; <var>c</var><sup>2</sup> = <var>a</var><sup>2</sup> + <var>b</var><sup>2</sup> &nbsp;|&nbsp; <var>LR</var> = ${f('2<var>b</var><sup>2</sup>', '<var>a</var>')} &nbsp;|&nbsp; <var>e</var> = ${f('<var>c</var>', '<var>a</var>')}`),
-            steps: `Bagi persamaan dengan 144 menjadi ${m(`${f('<var>y</var><sup>2</sup>', '48')} &minus; ${f('<var>x</var><sup>2</sup>', '36')} = 1`)}, sehingga ${m(`<var>a</var> = 4${sqrt('3')}`)}, ${m(`<var>b</var> = 6`)}, dan ${m(`<var>c</var> = ${sqrt('48 + 36')} = 2${sqrt('21')}`)}. Pernyataan I salah karena direktris seharusnya ${m(`<var>y</var> = &plusmn;${f('8', '7')}${sqrt('21')}`)}; pernyataan III salah karena panjang sumbu nyata bernilai positif (${m(`8${sqrt('3')}`)}). Jadi yang benar adalah II, IV, dan V.`
+            formula: m(`<var>y</var>' = &minus;sin(2<var>x</var> + 20&deg;) = <var>m</var> &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub>1</sub> = <var>m</var>(<var>x</var> &minus; <var>x</var><sub>1</sub>)`),
+            steps: `Gradien garis sejajar ${m(`<var>m</var> = ${f('3', '6')} = ${f('1', '2')}`)}. Dari ${m(`<var>y</var>' = &minus;sin(2<var>x</var> + 20&deg;) = ${f('1', '2')} &rArr; sin(2<var>x</var> + 20&deg;) = &minus;${f('1', '2')}`)}. Pada kuadran IV: ${m(`2<var>x</var> + 20&deg; = 330&deg; &rArr; <var>x</var> = 155&deg;`)}. Nilai ${m(`<var>y</var> = cos<sup>2</sup>(165&deg;) = (&minus;0,965)<sup>2</sup> &approx; 0,93`)}, sehingga ${m(`<var>y</var> &minus; 0,93 = ${f('1', '2')}(<var>x</var> &minus; 155&deg;) &rArr; <var>x</var> &minus; 2<var>y</var> + 1,86 &minus; 155&deg; = 0`)}.`
           }
         ],
 
-        /* GRUP KISI 3: Kedudukan Titik pada Lingkaran & Perbandingan P vs Q */
+        /* SOAL 3 */
         [
           {
-            topic: 'Lingkaran & Kuantitas P, Q (Kisi 3)',
+            img: 'soal-mtk-3.png',
+            topic: 'Optimasi Luas Balok (Soal 3)',
+            q: `Perhatikan gambar berikut!<br/>Sebuah balok tanpa tutup dengan alas persegi berukuran ${m(`<var>x</var> &times; <var>x</var>`)} dan tinggi ${m(`<var>t</var>`)} tampak seperti gambar. Jika kotak itu mempunyai volume ${m(`108 cm<sup>3</sup>`)}, maka agar luas permukaan kotak minimum, nilai ${m(`<var>x</var>`)} dan ${m(`<var>t</var>`)} pada balok tersebut adalah ....`,
+            options: [
+              m(`<var>x</var> = 6 dan <var>t</var> = 3`),
+              m(`<var>x</var> = 3 dan <var>t</var> = 3`),
+              m(`<var>x</var> = 3 dan <var>t</var> = 6`),
+              m(`<var>x</var> = 6 dan <var>t</var> = 6`),
+              m(`<var>x</var> = 2 dan <var>t</var> = 3`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>V</var> = <var>x</var><sup>2</sup><var>t</var> = 108 &nbsp;|&nbsp; <var>L</var>(<var>x</var>) = <var>x</var><sup>2</sup> + 4<var>xt</var> &nbsp;|&nbsp; <var>L</var>'(<var>x</var>) = 0`),
+            steps: `Substitusi ${m(`<var>t</var> = ${f('108', '<var>x</var><sup>2</sup>')}`)} ke luas permukaan: ${m(`<var>L</var>(<var>x</var>) = <var>x</var><sup>2</sup> + ${f('432', '<var>x</var>')}`)}. Syarat minimum ${m(`<var>L</var>'(<var>x</var>) = 2<var>x</var> &minus; ${f('432', '<var>x</var><sup>2</sup>')} = 0 &rArr; <var>x</var><sup>3</sup> = 216 &rArr; <var>x</var> = 6`)}, maka ${m(`<var>t</var> = ${f('108', '36')} = 3`)}.`
+          }
+        ],
+
+        /* SOAL 4 */
+        [
+          {
+            topic: 'Limit Aljabar L\'Hospital (Soal 4)',
+            q: `Jika ${m(`${lim('4')} ${f(`<var>ax</var><sup>2</sup> + <var>bx</var> &minus; ${sqrt('<var>x</var>')}`, '<var>x</var><sup>2</sup> &minus; 16')} = ${f('1', '2')}`)}, maka nilai dari ${m(`2<var>a</var> &minus; <var>b</var>`)} adalah ....`,
+            options: [
+              m(`41/8`),
+              m(`39/8`),
+              m(`43/8`),
+              m(`45/8`),
+              m(`37/8`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Syarat 0/0: pembilang(4) = 0 &nbsp;&amp;&nbsp; L'Hospital: ${lim('4')} ${f("<var>f</var>'(<var>x</var>)", "<var>g</var>'(<var>x</var>)")}`),
+            steps: `Bentuk ${m(`0/0`)}: ${m(`16<var>a</var> + 4<var>b</var> &minus; 2 = 0 &rArr; 8<var>a</var> + 2<var>b</var> = 1`)}. Dengan L'Hospital: ${m(`${f(`8<var>a</var> + <var>b</var> &minus; ${f('1', '4')}`, '8')} = ${f('1', '2')} &rArr; 8<var>a</var> + <var>b</var> = ${f('17', '4')}`)}. Eliminasi memberi ${m(`<var>b</var> = &minus;${f('13', '4')}`)} dan ${m(`<var>a</var> = ${f('15', '16')}`)}, maka ${m(`2<var>a</var> &minus; <var>b</var> = ${f('15', '8')} + ${f('26', '8')} = ${f('41', '8')}`)}.`
+          }
+        ],
+
+        /* SOAL 5 */
+        [
+          {
+            topic: 'Limit Aljabar Pemfaktoran (Soal 5)',
+            q: `Hasil dari ${m(`${lim('2')} ${f('<var>x</var><sup>4</sup> &minus; 13<var>x</var><sup>2</sup> + 36', '(<var>x</var><sup>2</sup> &minus; 9)(<var>x</var> &minus; 2)')}`)} adalah ....`,
+            options: [
+              m(`4`),
+              m(`1`),
+              m(`2`),
+              m(`3`),
+              m(`5`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>x</var><sup>4</sup> &minus; 13<var>x</var><sup>2</sup> + 36 = (<var>x</var><sup>2</sup> &minus; 9)(<var>x</var><sup>2</sup> &minus; 4)`),
+            steps: `Faktorkan pembilang: ${m(`${lim('2')} ${f('(<var>x</var><sup>2</sup> &minus; 9)(<var>x</var> &minus; 2)(<var>x</var> + 2)', '(<var>x</var><sup>2</sup> &minus; 9)(<var>x</var> &minus; 2)')} = ${lim('2')} (<var>x</var> + 2) = 2 + 2 = 4`)}.`
+          }
+        ],
+
+        /* SOAL 6 */
+        [
+          {
+            topic: 'Turunan Fungsi Bentuk Akar (Soal 6)',
+            q: `Jika ${m(`<var>f</var>(<var>x</var>) = ${sqrt('<var>x</var>')} + 2${sqrt('<var>x</var><sup>3</sup>')} &minus; ${f('1', '2')}${sqrt('<var>x</var><sup>7</sup>')}`)}, maka turunannya adalah ${m(`<var>f</var>'(<var>x</var>) =`)} ....`,
+            options: [
+              m(`${f('1', `2${sqrt('<var>x</var>')}`)} + 3${sqrt('<var>x</var>')} &minus; ${f('7', '4')}${sqrt('<var>x</var><sup>5</sup>')}`),
+              m(`${f('1', '2')}${sqrt('<var>x</var>')} + 3<var>x</var>${sqrt('<var>x</var>')} + ${f('7', '2')}${sqrt('<var>x</var><sup>7</sup>')}`),
+              m(`${f('2', sqrt('<var>x</var>'))} + 3${sqrt('<var>x</var>')} + ${f('7', `4${sqrt('<var>x</var><sup>5</sup>')}`)}`),
+              m(`2${sqrt('<var>x</var>')} + ${f('3', sqrt('<var>x</var>'))} + ${f('7', `4${sqrt('<var>x</var><sup>7</sup>')}`)}`),
+              m(`${f('1', `2${sqrt('<var>x</var>')}`)} + ${f('3', sqrt('<var>x</var>'))} + 7${sqrt('<var>x</var><sup>5</sup>')}`)
+            ],
+            k: encodeKey(0),
+            formula: m(`${sqrt('<var>x</var><sup><var>n</var></sup>')} = <var>x</var><sup><var>n</var>/2</sup> &nbsp;|&nbsp; (<var>ax</var><sup><var>p</var></sup>)' = <var>a</var> &middot; <var>p</var> &middot; <var>x</var><sup><var>p</var>&minus;1</sup>`),
+            steps: `Ubah ke pangkat pecahan: ${m(`<var>f</var>(<var>x</var>) = <var>x</var><sup>1/2</sup> + 2<var>x</var><sup>3/2</sup> &minus; ${f('1', '2')}<var>x</var><sup>7/2</sup>`)}. Turunannya: ${m(`<var>f</var>'(<var>x</var>) = ${f('1', '2')}<var>x</var><sup>&minus;1/2</sup> + 3<var>x</var><sup>1/2</sup> &minus; ${f('7', '4')}<var>x</var><sup>5/2</sup> = ${f('1', `2${sqrt('<var>x</var>')}`)} + 3${sqrt('<var>x</var>')} &minus; ${f('7', '4')}${sqrt('<var>x</var><sup>5</sup>')}`)}.`
+          }
+        ],
+
+        /* SOAL 7 */
+        [
+          {
+            topic: 'Garis Singgung Lingkaran & Kuantitas P, Q (Soal 7)',
+            q: `Diketahui persamaan lingkaran ${m(`<var>L</var> &equiv; <var>x</var><sup>2</sup> + <var>y</var><sup>2</sup> &minus; 4<var>x</var> + 2<var>y</var> &minus; 5 = 0`)} mempunyai dua garis singgung yaitu ${m(`<var>ax</var> + <var>by</var> = &minus;3`)} dan ${m(`<var>px</var> + <var>qy</var> = 17`)} dengan gradien garis singgungnya adalah ${m(`<var>m</var> = 3`)}.<div class="statement-list"><div class="statement-row"><span class="statement-roman">${m(`<var>P</var> =`)}</span><span>${m(`(<var>a</var> + <var>b</var>)`)}</span></div><div class="statement-row"><span class="statement-roman">${m(`<var>Q</var> =`)}</span><span>${m(`(<var>p</var> &minus; <var>q</var>)`)}</span></div></div><br/>Manakah hubungan yang benar antara kuantitas ${m(`<var>P</var>`)} dan ${m(`<var>Q</var>`)} berikut berdasarkan informasi yang diberikan?`,
+            options: [
+              m(`<var>P</var> &lt; <var>Q</var>`),
+              m(`<var>P</var> &gt; <var>Q</var>`),
+              m(`<var>P</var> = <var>Q</var>`),
+              `Informasi yang diberikan tidak cukup untuk memutuskan hubungan antara P dan Q`,
+              m(`2<var>P</var> = <var>Q</var>`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>y</var> &minus; <var>b</var> = <var>m</var>(<var>x</var> &minus; <var>a</var>) &plusmn; <var>r</var>${sqrt('1 + <var>m</var><sup>2</sup>')}`),
+            steps: `Pusat lingkaran ${m(`(2, &minus;1)`)} dan ${m(`<var>r</var> = ${sqrt('4 + 1 + 5')} = ${sqrt('10')}`)}. Dengan ${m(`<var>m</var> = 3`)}: ${m(`<var>y</var> + 1 = 3(<var>x</var> &minus; 2) &plusmn; ${sqrt('10')}${sqrt('10')} &rArr; 3<var>x</var> &minus; <var>y</var> = 7 &mp; 10`)}. Garis pertama: ${m(`3<var>x</var> &minus; <var>y</var> = &minus;3 &rArr; <var>a</var> = 3, <var>b</var> = &minus;1 &rArr; <var>P</var> = 2`)}. Garis kedua: ${m(`3<var>x</var> &minus; <var>y</var> = 17 &rArr; <var>p</var> = 3, <var>q</var> = &minus;1 &rArr; <var>Q</var> = 4`)}, sehingga ${m(`<var>P</var> &lt; <var>Q</var>`)}.`
+          }
+        ],
+
+        /* SOAL 8 */
+        [
+          {
+            topic: 'Limit Tak Hingga Aljabar (Soal 8)',
+            q: `Hasil dari ${m(`${lim('&infin;')} &nbsp;<var>x</var>(${sqrt(`25 &minus; ${f('10', '<var>x</var>')}`)} &minus; ${sqrt(`25 + ${f('10', '<var>x</var>')}`)})`)} adalah ....`,
+            options: [
+              m(`&minus;2`),
+              m(`1`),
+              m(`4`),
+              m(`&minus;6`),
+              m(`3`)
+            ],
+            k: encodeKey(0),
+            formula: m(`${lim('&infin;')} &nbsp;(${sqrt('<var>ax</var><sup>2</sup> + <var>bx</var> + <var>c</var>')} &minus; ${sqrt('<var>ax</var><sup>2</sup> + <var>qx</var> + <var>r</var>')}) = ${f('<var>b</var> &minus; <var>q</var>', `2${sqrt('<var>a</var>')}`)}`),
+            steps: `Kalikan sekawan atau masukkan ${m(`<var>x</var> = ${sqrt('<var>x</var><sup>2</sup>')}`)} ke dalam akar: ${m(`${lim('&infin;')} &nbsp;(${sqrt('25<var>x</var><sup>2</sup> &minus; 10<var>x</var>')} &minus; ${sqrt('25<var>x</var><sup>2</sup> + 10<var>x</var>')}) = ${f('&minus;10 &minus; 10', `2${sqrt('25')}`)} = ${f('&minus;20', '10')} = &minus;2`)}.`
+          }
+        ],
+
+        /* SOAL 9 */
+        [
+          {
+            topic: 'Turunan Komposisi Trigonometri (Soal 9)',
+            q: `Turunan pertama dari fungsi ${m(`<var>f</var>(<var>x</var>) = sin<sup>3</sup>(4 &minus; 3<var>x</var>)`)} adalah ....`,
+            options: [
+              m(`&minus;9sin<sup>2</sup>(4 &minus; 3<var>x</var>)cos(4 &minus; 3<var>x</var>)`),
+              m(`&minus;9sin<sup>2</sup>(4 &minus; 3<var>x</var>)sin(4 &minus; 3<var>x</var>)`),
+              m(`&minus;9cos<sup>2</sup>(4 &minus; 3<var>x</var>)sin(4 &minus; 3<var>x</var>)`),
+              m(`&minus;9cos<sup>2</sup>(4 &minus; 3<var>x</var>)cos(4 &minus; 3<var>x</var>)`),
+              m(`9cos<sup>2</sup>(4 &minus; 3<var>x</var>)sin(4 &minus; 3<var>x</var>)`)
+            ],
+            k: encodeKey(0),
+            formula: m(`(sin<sup><var>n</var></sup><var>u</var>)' = <var>n</var> &middot; sin<sup><var>n</var>&minus;1</sup><var>u</var> &middot; cos <var>u</var> &middot; <var>u</var>'`),
+            steps: m(`Gunakan aturan rantai: <var>f</var>'(<var>x</var>) = 3sin<sup>2</sup>(4 &minus; 3<var>x</var>) &middot; cos(4 &minus; 3<var>x</var>) &middot; (&minus;3) = &minus;9sin<sup>2</sup>(4 &minus; 3<var>x</var>)cos(4 &minus; 3<var>x</var>).`)
+          }
+        ],
+
+        /* SOAL 10 */
+        [
+          {
+            img: 'soal-mtk-10.png',
+            topic: 'Limit & Kekontinuan Grafik (Soal 10)',
+            q: `Perhatikan gambar berikut ini!<br/>Berdasarkan gambar, nilai dari ${m(`3<var>f</var>(&minus;2) &minus; 2<var>f</var>(3) + 3(${lim('&minus;2<sup>+</sup>')} <var>f</var>(<var>x</var>))`)} adalah ....`,
+            options: [
+              m(`5`),
+              m(`3`),
+              m(`2`),
+              m(`&minus;1`),
+              m(`&minus;8`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>f</var>(<var>a</var>) = nilai bulatan penuh &nbsp;|&nbsp; ${lim('<var>a</var><sup>+</sup>')} <var>f</var>(<var>x</var>) = pendekatan dari kanan`),
+            steps: `Dari grafik diperoleh bulatan penuh ${m(`<var>f</var>(&minus;2) = 2`)} dan ${m(`<var>f</var>(3) = &minus;1`)}, serta limit kanan ${m(`${lim('&minus;2<sup>+</sup>')} <var>f</var>(<var>x</var>) = &minus;1`)}. Maka ${m(`3(2) &minus; 2(&minus;1) + 3(&minus;1) = 6 + 2 &minus; 3 = 5`)}.`
+          }
+        ],
+
+        /* SOAL 11 */
+        [
+          {
+            topic: 'Lingkaran & Kuantitas P, Q (Soal 11)',
             q: `Titik ${m(`<var>A</var>(<var>p</var>, 3)`)} dan ${m(`<var>B</var>(0, <var>q</var>)`)} terletak pada lingkaran ${m(`<var>L</var> &equiv; <var>x</var><sup>2</sup> + <var>y</var><sup>2</sup> &minus; 6<var>x</var> + 2<var>y</var> &minus; 15 = 0`)}, memiliki pusat lingkaran ${m(`<var>P</var>(<var>a</var>, <var>b</var>)`)}, dan jari-jari ${m(`<var>r</var>`)} dengan nilai ${m(`<var>p</var> &gt; 0`)}, ${m(`<var>p</var> &ne; 0`)}, dan ${m(`<var>q</var> &lt; 0`)}.<div class="statement-list"><div class="statement-row"><span class="statement-roman">${m(`<var>P</var> =`)}</span><span>${m(`<var>q</var>(<var>a</var> + <var>b</var>) &minus; (<var>p</var> &times; <var>c</var>)`)}</span></div><div class="statement-row"><span class="statement-roman">${m(`<var>Q</var> =`)}</span><span>${m(`<var>c</var>(<var>q</var> &minus; <var>b</var>) &minus; (<var>q</var> &times; <var>r</var>)`)}</span></div></div><br/>Manakah hubungan yang benar antara kuantitas ${m(`<var>P</var>`)} dan ${m(`<var>Q</var>`)} berikut berdasarkan informasi yang diberikan?`,
             options: [
               m(`<var>P</var> &lt; <var>Q</var>`),
               m(`<var>P</var> &gt; <var>Q</var>`),
               m(`<var>P</var> = <var>Q</var>`),
-              m(`2<var>P</var> = <var>Q</var>`),
-              `Informasi yang diberikan tidak cukup`
+              `Informasi yang diberikan tidak cukup untuk memutuskan hubungan antara P dan Q`,
+              m(`2<var>P</var> = <var>Q</var>`)
             ],
             k: encodeKey(0),
             formula: m(`Pusat (&minus;${f('<var>A</var>', '2')}, &minus;${f('<var>B</var>', '2')}) &nbsp;|&nbsp; <var>r</var> = ${sqrt('<var>a</var><sup>2</sup> + <var>b</var><sup>2</sup> &minus; <var>c</var>')}`),
-            steps: `Dari lingkaran didapat ${m(`<var>a</var> = 3`)}, ${m(`<var>b</var> = &minus;1`)}, ${m(`<var>c</var> = &minus;15`)}, dan ${m(`<var>r</var> = ${sqrt('9 + 1 + 15')} = 5`)}. Substitusi ${m(`<var>A</var>(<var>p</var>, 3)`)} memberi ${m(`<var>p</var><sup>2</sup> &minus; 6<var>p</var> = 0 &rArr; <var>p</var> = 6`)}. Substitusi ${m(`<var>B</var>(0, <var>q</var>)`)} memberi ${m(`<var>q</var><sup>2</sup> + 2<var>q</var> &minus; 15 = 0 &rArr; <var>q</var> = &minus;5`)}. Maka ${m(`<var>P</var> = (&minus;5)(2) &minus; (6 &times; (&minus;15)) = 80`)} dan ${m(`<var>Q</var> = (&minus;15)(&minus;4) &minus; (&minus;5 &times; 5) = 85`)}, sehingga ${m(`<var>P</var> &lt; <var>Q</var>`)}.`
+            steps: `Pusat ${m(`<var>P</var>(3, &minus;1)`)} dan ${m(`<var>r</var> = ${sqrt('9 + 1 + 15')} = 5`)}. Substitusi ${m(`<var>A</var>(<var>p</var>, 3)`)}: ${m(`<var>p</var><sup>2</sup> &minus; 6<var>p</var> = 0 &rArr; <var>p</var> = 6`)}. Substitusi ${m(`<var>B</var>(0, <var>q</var>)`)}: ${m(`<var>q</var><sup>2</sup> + 2<var>q</var> &minus; 15 = 0 &rArr; <var>q</var> = &minus;5`)}. Dengan ${m(`<var>c</var> = &minus;15`)}: ${m(`<var>P</var> = &minus;5(2) &minus; (6 &times; (&minus;15)) = 80`)} dan ${m(`<var>Q</var> = &minus;15(&minus;4) &minus; (&minus;5 &times; 5) = 85`)}, sehingga ${m(`<var>P</var> &lt; <var>Q</var>`)}.`
           }
         ],
 
-        /* GRUP KISI 4: Garis Singgung Lingkaran - Tabel Benar/Salah */
+        /* SOAL 13 (Nomor 12 tidak ada di daftar) */
         [
           {
-            topic: 'Garis Singgung Lingkaran (Kisi 4)',
-            q: `Diketahui lingkaran ${m(`<var>L</var> &equiv; (<var>x</var> &minus; 1)<sup>2</sup> + (<var>y</var> + 2)<sup>2</sup> = 25`)}. Perhatikan tabel pernyataan berikut terkait garis singgung dan kedudukan garis pada lingkaran ${m(`<var>L</var>`)}:<div class="bs-table-wrap"><table class="bs-table"><thead><tr><th>No.</th><th>Pernyataan Garis Singgung Lingkaran</th></tr></thead><tbody><tr><td>1</td><td>Persamaan garis singgung di titik ${m(`<var>A</var>(4, 2)`)} pada lingkaran adalah ${m(`3<var>x</var> + 4<var>y</var> &minus; 20 = 0`)}</td></tr><tr><td>2</td><td>Garis ${m(`4<var>x</var> &minus; 3<var>y</var> + 10 = 0`)} tegak lurus terhadap garis singgung di titik ${m(`<var>A</var>(4, 2)`)}</td></tr><tr><td>3</td><td>Persamaan garis singgung bergradien ${m(`<var>m</var> = &minus;${f('3', '4')}`)} adalah ${m(`3<var>x</var> + 4<var>y</var> + 30 = 0`)} atau ${m(`3<var>x</var> + 4<var>y</var> &minus; 20 = 0`)}</td></tr><tr><td>4</td><td>Garis singgung di titik ${m(`<var>A</var>(4, 2)`)} sejajar dengan garis ${m(`3<var>x</var> &minus; 4<var>y</var> + 5 = 0`)}</td></tr></tbody></table></div>Susunan nilai kebenaran (Benar/Salah) dari pernyataan 1 sampai 4 secara berurutan adalah ....`,
+            topic: 'Limit Fungsi Trigonometri (Soal 13)',
+            q: `Hasil dari ${m(`${lim('0')} ${f('4 &minus; 4cos<sup>2</sup>5<var>x</var>', 'cos 3<var>x</var> &minus; cos 2<var>x</var>')}`)} adalah ....`,
             options: [
-              `Benar &ndash; Benar &ndash; Benar &ndash; Salah`,
-              `Benar &ndash; Salah &ndash; Benar &ndash; Salah`,
-              `Benar &ndash; Benar &ndash; Salah &ndash; Benar`,
-              `Salah &ndash; Benar &ndash; Benar &ndash; Salah`,
-              `Benar &ndash; Benar &ndash; Benar &ndash; Benar`
-            ],
-            k: encodeKey(0),
-            formula: m(`(<var>x</var><sub>1</sub> &minus; <var>a</var>)(<var>x</var> &minus; <var>a</var>) + (<var>y</var><sub>1</sub> &minus; <var>b</var>)(<var>y</var> &minus; <var>b</var>) = <var>r</var><sup>2</sup> &nbsp;|&nbsp; <var>y</var> &minus; <var>b</var> = <var>m</var>(<var>x</var> &minus; <var>a</var>) &plusmn; <var>r</var>${sqrt('1 + <var>m</var><sup>2</sup>')}`),
-            steps: `Pernyataan 1: ${m(`3(<var>x</var> &minus; 1) + 4(<var>y</var> + 2) = 25 &rArr; 3<var>x</var> + 4<var>y</var> &minus; 20 = 0`)} (<strong>Benar</strong>). Pernyataan 2: gradien ${m(`4<var>x</var> &minus; 3<var>y</var> + 10 = 0`)} adalah ${m(`${f('4', '3')}`)}, dikali ${m(`&minus;${f('3', '4')}`)} hasilnya ${m(`&minus;1`)} (<strong>Benar</strong>). Pernyataan 3: ${m(`<var>y</var> + 2 = &minus;${f('3', '4')}(<var>x</var> &minus; 1) &plusmn; 5(${f('5', '4')}) &rArr; 3<var>x</var> + 4<var>y</var> + 30 = 0`)} atau ${m(`3<var>x</var> + 4<var>y</var> &minus; 20 = 0`)} (<strong>Benar</strong>). Pernyataan 4: gradien berbeda, tidak sejajar (<strong>Salah</strong>).`
-          }
-        ],
-
-        /* GRUP KISI 5: Dua Garis Singgung Lingkaran & Perbandingan Kuantitas P dan Q */
-        [
-          {
-            topic: 'Garis Singgung & Kuantitas P, Q (Kisi 5)',
-            q: `Diketahui lingkaran ${m(`<var>L</var> &equiv; <var>x</var><sup>2</sup> + <var>y</var><sup>2</sup> &minus; 4<var>x</var> + 6<var>y</var> &minus; 12 = 0`)} memiliki dua garis singgung sejajar dengan gradien ${m(`<var>m</var> = ${f('4', '3')}`)}, masing-masing memotong sumbu-${m(`<var>Y</var>`)} di titik ${m(`(0, <var>y</var><sub>1</sub>)`)} dan ${m(`(0, <var>y</var><sub>2</sub>)`)} dengan ${m(`<var>y</var><sub>1</sub> &gt; <var>y</var><sub>2</sub>`)}. Perhatikan kuantitas berikut:<div class="statement-list"><div class="statement-row"><span class="statement-roman">${m(`<var>P</var> =`)}</span><span>${m(`3<var>y</var><sub>1</sub> &minus; 3<var>y</var><sub>2</sub>`)}</span></div><div class="statement-row"><span class="statement-roman">${m(`<var>Q</var> =`)}</span><span>${m(`10<var>r</var>`)} &nbsp;(dengan ${m(`<var>r</var>`)} adalah jari-jari lingkaran ${m(`<var>L</var>`)})</span></div></div><br/>Manakah hubungan yang benar antara kuantitas ${m(`<var>P</var>`)} dan ${m(`<var>Q</var>`)} berdasarkan informasi tersebut?`,
-            options: [
-              m(`<var>P</var> = <var>Q</var>`),
-              m(`<var>P</var> &gt; <var>Q</var>`),
-              m(`<var>P</var> &lt; <var>Q</var>`),
-              m(`<var>P</var> = 2<var>Q</var>`),
-              `Informasi yang diberikan tidak cukup`
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>y</var> &minus; <var>b</var> = <var>m</var>(<var>x</var> &minus; <var>a</var>) &plusmn; <var>r</var>${sqrt('1 + <var>m</var><sup>2</sup>')}`),
-            steps: `Pusat lingkaran ${m(`(2, &minus;3)`)} dan ${m(`<var>r</var> = ${sqrt('4 + 9 + 12')} = 5`)}. Persamaan garis singgung: ${m(`<var>y</var> + 3 = ${f('4', '3')}(<var>x</var> &minus; 2) &plusmn; 5(${f('5', '3')})`)}. Saat ${m(`<var>x</var> = 0`)}: ${m(`<var>y</var><sub>1</sub> = &minus;3 &minus; ${f('8', '3')} + ${f('25', '3')} = ${f('8', '3')}`)} dan ${m(`<var>y</var><sub>2</sub> = &minus;3 &minus; ${f('8', '3')} &minus; ${f('25', '3')} = &minus;14`)}. Maka ${m(`<var>P</var> = 3(${f('8', '3')}) &minus; 3(&minus;14) = 8 + 42 = 50`)} dan ${m(`<var>Q</var> = 10(5) = 50`)}, sehingga ${m(`<var>P</var> = <var>Q</var>`)}.`
-          }
-        ],
-
-        /* GRUP KISI 6: Limit Fungsi Aljabar (Pemfaktoran) */
-        [
-          {
-            topic: 'Limit Aljabar Pemfaktoran (Kisi 6)',
-            q: `Hasil dari ${m(`${lim('2')} ${f('<var>x</var><sup>4</sup> &minus; 13<var>x</var><sup>2</sup> + 36', '(<var>x</var><sup>2</sup> &minus; 9)(<var>x</var> &minus; 2)')}`)} adalah ....`,
-            options: [
-              m(`4`),
-              m(`2`),
-              m(`0`),
-              m(`&minus;2`),
-              m(`&minus;4`)
-            ],
-            k: encodeKey(0),
-            formula: `Faktorkan pembilang lalu coret faktor pembuat nol ${m(`(<var>x</var> &minus; 2)`)}`,
-            steps: `Faktorkan pembilang: ${m(`<var>x</var><sup>4</sup> &minus; 13<var>x</var><sup>2</sup> + 36 = (<var>x</var><sup>2</sup> &minus; 4)(<var>x</var><sup>2</sup> &minus; 9) = (<var>x</var> &minus; 2)(<var>x</var> + 2)(<var>x</var><sup>2</sup> &minus; 9)`)}. Coret ${m(`(<var>x</var><sup>2</sup> &minus; 9)(<var>x</var> &minus; 2)`)} dengan penyebut sehingga tersisa ${m(`${lim('2')} (<var>x</var> + 2) = 2 + 2 = 4`)}.`
-          },
-          {
-            topic: 'Limit Aljabar Pemfaktoran (Kisi 6)',
-            q: `Nilai dari ${m(`${lim('4')} ${f('<var>x</var><sup>2</sup> &minus; 6<var>x</var> + 8', '2<var>x</var><sup>3</sup> &minus; 4<var>x</var><sup>2</sup> &minus; 16<var>x</var>')}`)} adalah ....`,
-            options: [
-              m(f('1', '24')),
-              m(f('1', '12')),
-              m(f('1', '6')),
-              m(f('1', '4')),
-              m(f('1', '2'))
-            ],
-            k: encodeKey(0),
-            formula: `Faktorkan pembilang dan penyebut lalu coret ${m(`(<var>x</var> &minus; 4)`)}`,
-            steps: `Pembilang ${m(`= (<var>x</var> &minus; 4)(<var>x</var> &minus; 2)`)} dan penyebut ${m(`= 2<var>x</var>(<var>x</var><sup>2</sup> &minus; 2<var>x</var> &minus; 8) = 2<var>x</var>(<var>x</var> &minus; 4)(<var>x</var> + 2)`)}. Coret ${m(`(<var>x</var> &minus; 4)`)} lalu substitusi ${m(`<var>x</var> = 4`)}: ${m(`${f('4 &minus; 2', '2(4)(4 + 2)')} = ${f('2', '48')} = ${f('1', '24')}`)}.`
-          }
-        ],
-
-        /* GRUP KISI 7: Limit Fungsi Aljabar (Akar Sekawan) */
-        [
-          {
-            topic: 'Limit Aljabar Akar Sekawan (Kisi 7)',
-            q: `Hasil dari ${m(`${lim('3')} ${f('<var>x</var><sup>2</sup> &minus; 7<var>x</var> + 12', `${sqrt('2<var>x</var> + 2')} &minus; ${sqrt('3<var>x</var> &minus; 1')}`)}`)} adalah ....`,
-            options: [
-              m(`4${sqrt('2')}`),
-              m(`2${sqrt('2')}`),
-              m(sqrt('2')),
-              m(`&minus;2${sqrt('2')}`),
-              m(`&minus;4${sqrt('2')}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`(${sqrt('<var>u</var>')} &minus; ${sqrt('<var>v</var>')})(${sqrt('<var>u</var>')} + ${sqrt('<var>v</var>')}) = <var>u</var> &minus; <var>v</var>`),
-            steps: `Kalikan akar sekawan penyebut: ${m(`${f(`(<var>x</var> &minus; 3)(<var>x</var> &minus; 4)(${sqrt('2<var>x</var> + 2')} + ${sqrt('3<var>x</var> &minus; 1')})`, '(2<var>x</var> + 2) &minus; (3<var>x</var> &minus; 1)')}`)}. Penyebut menjadi ${m(`&minus;(<var>x</var> &minus; 3)`)}. Coret ${m(`(<var>x</var> &minus; 3)`)} dan substitusi ${m(`<var>x</var> = 3`)}: ${m(`${f(`(3 &minus; 4)(${sqrt('8')} + ${sqrt('8')})`, '&minus;1')} = 2${sqrt('8')} = 4${sqrt('2')}`)}.`
-          },
-          {
-            topic: 'Limit Aljabar Akar Sekawan (Kisi 7)',
-            q: `Nilai dari ${m(`${lim('3')} ${f(`${sqrt('<var>x</var> + 4')} &minus; ${sqrt('2<var>x</var> + 1')}`, `${sqrt('3<var>x</var> + 1')} &minus; ${sqrt('<var>x</var> + 7')}`)}`)} adalah ....`,
-            options: [
-              m(`&minus;${f(sqrt('70'), '14')}`),
-              m(f(sqrt('70'), '14')),
-              m(`&minus;${f(sqrt('70'), '7')}`),
-              m(f(sqrt('70'), '7')),
-              m(`&minus;${f('1', '2')}`)
-            ],
-            k: encodeKey(0),
-            formula: `Kalikan akar sekawan pembilang dan penyebut sekaligus`,
-            steps: `Diperoleh ${m(`${lim('3')} ${f('(<var>x</var> + 4) &minus; (2<var>x</var> + 1)', '(3<var>x</var> + 1) &minus; (<var>x</var> + 7)')} &middot; ${f(`${sqrt('3<var>x</var> + 1')} + ${sqrt('<var>x</var> + 7')}`, `${sqrt('<var>x</var> + 4')} + ${sqrt('2<var>x</var> + 1')}`)} = ${f('&minus;(<var>x</var> &minus; 3)', '2(<var>x</var> &minus; 3)')} &middot; ${f(`2${sqrt('10')}`, `2${sqrt('7')}`)} = &minus;${f(sqrt('10'), `2${sqrt('7')}`)} = &minus;${f(sqrt('70'), '14')}`)}.`
-          }
-        ],
-
-        /* GRUP KISI 8 & 10: Limit Aljabar Bervariabel (Aturan L'Hospital) */
-        [
-          {
-            topic: 'Limit L\'Hospital Bervariabel (Kisi 8)',
-            q: `Jika ${m(`${lim('4')} ${f('<var>ax</var><sup>2</sup> + <var>bx</var> &minus; ' + sqrt('<var>x</var>'), '<var>x</var><sup>2</sup> &minus; 16')} = ${f('1', '2')}`)}, maka nilai dari ${m(`2<var>a</var> &minus; <var>b</var>`)} adalah ....`,
-            options: [
-              m(f('41', '8')),
-              m(f('31', '8')),
-              m(f('21', '8')),
-              m(f('15', '8')),
-              m(f('11', '8'))
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat 0/0: pembilang(4) = 0 &nbsp;&amp;&nbsp; L'Hospital: ${lim('4')} ${f("<var>f</var>'(<var>x</var>)", "<var>g</var>'(<var>x</var>)")}`),
-            steps: `Syarat pembilang nol di ${m(`<var>x</var> = 4`)}: ${m(`16<var>a</var> + 4<var>b</var> &minus; 2 = 0 &rArr; 8<var>a</var> + 2<var>b</var> = 1`)}. Dengan L'Hospital: ${m(`${lim('4')} ${f(`2<var>ax</var> + <var>b</var> &minus; ${f('1', `2${sqrt('<var>x</var>')}`)}`, '2<var>x</var>')} = ${f('1', '2')} &rArr; 8<var>a</var> + <var>b</var> = ${f('17', '4')}`)}. Eliminasi memberi ${m(`<var>b</var> = &minus;${f('13', '4')}`)} dan ${m(`<var>a</var> = ${f('15', '16')}`)}, sehingga ${m(`2<var>a</var> &minus; <var>b</var> = ${f('15', '8')} + ${f('26', '8')} = ${f('41', '8')}`)}.`
-          },
-          {
-            topic: 'Limit L\'Hospital Lanjutan (Kisi 10)',
-            q: `Diketahui ${m(`${lim('0')} ${f(`${sqrt('<var>ax</var> + <var>b</var>')} &minus; 2`, '<var>x</var>')} = 1`)}. Dengan menggunakan nilai ${m(`<var>a</var>`)} dan ${m(`<var>b</var>`)} yang diperoleh, nilai dari ${m(`${lim('2')} ${f('<var>ax</var><sup>2</sup> &minus; <var>bx</var> &minus; 8', '<var>x</var><sup>2</sup> &minus; 4')}`)} adalah ....`,
-            options: [
-              m(`3`),
-              m(`6`),
-              m(`2`),
-              m(`4`),
-              m(`1`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Cari <var>a</var>, <var>b</var> via syarat 0/0 &amp; L'Hospital, lalu substitusi ke limit kedua`),
-            steps: `Pada limit pertama, syarat pembilang nol di ${m(`<var>x</var> = 0`)}: ${m(`${sqrt('<var>b</var>')} &minus; 2 = 0 &rArr; <var>b</var> = 4`)}. Dengan L'Hospital: ${m(`${lim('0')} ${f('<var>a</var>', `2${sqrt('<var>ax</var> + 4')}`)} = 1 &rArr; ${f('<var>a</var>', '4')} = 1 &rArr; <var>a</var> = 4`)}. Substitusi ke limit kedua: ${m(`${lim('2')} ${f('4<var>x</var><sup>2</sup> &minus; 4<var>x</var> &minus; 8', '<var>x</var><sup>2</sup> &minus; 4')} = ${lim('2')} ${f('4(<var>x</var> &minus; 2)(<var>x</var> + 1)', '(<var>x</var> &minus; 2)(<var>x</var> + 2)')} = ${f('4(3)', '4')} = 3`)}.`
-          }
-        ],
-
-        /* GRUP KISI 9: Limit Tak Hingga Fungsi Aljabar Bentuk (oo/oo) */
-        [
-          {
-            topic: 'Limit Tak Hingga Aljabar (Kisi 9)',
-            q: `Hasil dari ${m(`${lim('&infin;')} ${f(`<var>x</var><sup>4</sup> + 2<var>x</var><sup>2</sup>${sqrt('<var>x</var>')} &minus; 3<var>x</var> + 5`, `3${sqrt('<var>x</var><sup>7</sup>')} &minus; 4<var>x</var><sup>3</sup>${sqrt('<var>x</var><sup>2</sup>')} &minus; 2`)}`)} adalah ....`,
-            options: [
-              m(`&minus;${f('1', '4')}`),
-              m(f('1', '4')),
-              m(f('1', '3')),
-              m(`&minus;${f('1', '3')}`),
-              m(`0`)
-            ],
-            k: encodeKey(0),
-            formula: `Pangkat tertinggi pembilang = penyebut &rArr; bagi koefisien pangkat tertinggi`,
-            steps: `Pangkat tertinggi pembilang adalah ${m(`<var>x</var><sup>4</sup>`)} (koefisien 1). Pada penyebut, ${m(`&minus;4<var>x</var><sup>3</sup>${sqrt('<var>x</var><sup>2</sup>')} = &minus;4<var>x</var><sup>4</sup>`)} adalah pangkat tertinggi (koefisien ${m(`&minus;4`)}). Jadi nilai limitnya ${m(`= ${f('1', '&minus;4')} = &minus;${f('1', '4')}`)}.`
-          },
-          {
-            topic: 'Limit Tak Hingga Aljabar (Kisi 9)',
-            q: `Nilai dari ${m(`${lim('&infin;')} ${f('(<var>2x</var> &minus; 1)<sup>2</sup>(3<var>x</var> + 2)', '(<var>x</var> + 4)(6<var>x</var><sup>2</sup> &minus; 5<var>x</var> + 1)')}`)} adalah ....`,
-            options: [
-              m(`2`),
-              m(`3`),
-              m(`4`),
-              m(`6`),
-              m(`1`)
-            ],
-            k: encodeKey(0),
-            formula: `Bandingkan koefisien suku berderajat tertinggi pembilang dan penyebut`,
-            steps: `Suku pangkat tertinggi pembilang: ${m(`(2<var>x</var>)<sup>2</sup>(3<var>x</var>) = 12<var>x</var><sup>3</sup>`)}. Suku pangkat tertinggi penyebut: ${m(`(<var>x</var>)(6<var>x</var><sup>2</sup>) = 6<var>x</var><sup>3</sup>`)}. Karena derajatnya sama-sama 3, nilai limit ${m(`= ${f('12', '6')} = 2`)}.`
-          }
-        ],
-
-        /* GRUP KISI 11: Limit Tak Hingga Bentuk (oo - oo) Bervariabel a dan b */
-        [
-          {
-            topic: 'Limit Tak Hingga Bervariabel a, b (Kisi 11)',
-            q: `Diketahui ${m(`${lim('&infin;')} &nbsp;(${sqrt('4<var>x</var><sup>2</sup> + <var>ax</var> &minus; 3')} &minus; (2<var>x</var> + <var>b</var>)) = 3`)}. Jika ${m(`<var>a</var> + 2<var>b</var> = 18`)}, maka nilai dari ${m(`<var>a</var> &minus; <var>b</var>`)} adalah ....`,
-            options: [
-              m(`15`),
-              m(`17`),
-              m(`13`),
-              m(`11`),
-              m(`9`)
-            ],
-            k: encodeKey(0),
-            formula: m(`${lim('&infin;')} &nbsp;(${sqrt('<var>px</var><sup>2</sup> + <var>qx</var> + <var>r</var>')} &minus; ${sqrt('<var>px</var><sup>2</sup> + <var>sx</var> + <var>t</var>')}) = ${f('<var>q</var> &minus; <var>s</var>', `2${sqrt('<var>p</var>')}`)}`),
-            steps: `Ubah ${m(`(2<var>x</var> + <var>b</var>) = ${sqrt('4<var>x</var><sup>2</sup> + 4<var>bx</var> + <var>b</var><sup>2</sup>')}`)}. Nilai limitnya: ${m(`${f('<var>a</var> &minus; 4<var>b</var>', `2${sqrt('4')}`)} = 3 &rArr; <var>a</var> &minus; 4<var>b</var> = 12`)}. Eliminasi dengan ${m(`<var>a</var> + 2<var>b</var> = 18`)}: kurangkan kedua persamaan sehingga ${m(`6<var>b</var> = 6 &rArr; <var>b</var> = 1`)}, lalu substitusi didapat ${m(`<var>a</var> = 16`)}. Jadi nilai ${m(`<var>a</var> &minus; <var>b</var> = 16 &minus; 1 = 15`)}.`
-          }
-        ],
-
-        /* GRUP KISI 12: Limit Tak Hingga Fungsi Aljabar Bentuk (oo - oo) */
-        [
-          {
-            topic: 'Limit Tak Hingga (&infin; &minus; &infin;) (Kisi 12)',
-            q: `Hasil dari ${m(`${lim('&infin;')} &nbsp;<var>x</var>(${sqrt(`25 &minus; ${f('10', '<var>x</var>')}`)} &minus; ${sqrt(`25 + ${f('10', '<var>x</var>')}`)})`)} adalah ....`,
-            options: [
-              m(`&minus;2`),
-              m(`2`),
-              m(`&minus;1`),
-              m(`1`),
-              m(`0`)
-            ],
-            k: encodeKey(0),
-            formula: m(`${lim('&infin;')} &nbsp;(${sqrt('<var>ax</var><sup>2</sup> + <var>bx</var> + <var>c</var>')} &minus; ${sqrt('<var>ax</var><sup>2</sup> + <var>qx</var> + <var>r</var>')}) = ${f('<var>b</var> &minus; <var>q</var>', `2${sqrt('<var>a</var>')}`)}`),
-            steps: `Masukkan ${m(`<var>x</var> = ${sqrt('<var>x</var><sup>2</sup>')}`)} ke dalam akar menjadi ${m(`${lim('&infin;')} &nbsp;(${sqrt('25<var>x</var><sup>2</sup> &minus; 10<var>x</var>')} &minus; ${sqrt('25<var>x</var><sup>2</sup> + 10<var>x</var>')})`)}. Karena ${m(`<var>a</var> = 25`)}, ${m(`<var>b</var> = &minus;10`)}, dan ${m(`<var>q</var> = 10`)}, nilainya ${m(`= ${f('&minus;10 &minus; 10', `2${sqrt('25')}`)} = ${f('&minus;20', '10')} = &minus;2`)}.`
-          },
-          {
-            topic: 'Limit Tak Hingga (&infin; &minus; &infin;) (Kisi 12)',
-            q: `Nilai dari ${m(`${lim('&infin;')} &nbsp;(${sqrt('9<var>x</var><sup>2</sup> + 6<var>x</var> &minus; 1')} &minus; (3<var>x</var> &minus; 2))`)} adalah ....`,
-            options: [
-              m(`3`),
-              m(`2`),
-              m(`1`),
-              m(`&minus;1`),
-              m(`0`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Ubah (3<var>x</var> &minus; 2) = ${sqrt('9<var>x</var><sup>2</sup> &minus; 12<var>x</var> + 4')}, lalu gunakan ${f('<var>b</var> &minus; <var>q</var>', `2${sqrt('<var>a</var>')}`)}`),
-            steps: `Dengan ${m(`<var>b</var> = 6`)}, ${m(`<var>q</var> = &minus;12`)}, dan ${m(`<var>a</var> = 9`)}, nilai limitnya adalah ${m(`${f('6 &minus; (&minus;12)', `2${sqrt('9')}`)} = ${f('18', '6')} = 3`)}.`
-          }
-        ],
-
-        /* GRUP KISI 13 & 14: Limit Fungsi Trigonometri */
-        [
-          {
-            topic: 'Limit Trigonometri (Kisi 13 & 14)',
-            q: `Nilai dari ${m(`${lim('0')} ${f('(<var>x</var><sup>2</sup> &minus; 1) sin 6<var>x</var>', '<var>x</var><sup>3</sup> + 3<var>x</var><sup>2</sup> + 2<var>x</var>')}`)} adalah ....`,
-            options: [
-              m(`&minus;3`),
-              m(`3`),
-              m(`&minus;6`),
-              m(`6`),
-              m(`&minus;${f('3', '2')}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`${lim('0')} ${f('sin <var>ax</var>', '<var>bx</var>')} = ${f('<var>a</var>', '<var>b</var>')}`),
-            steps: `Faktorkan aljabarnya: ${m(`${f('(<var>x</var> &minus; 1)(<var>x</var> + 1) sin 6<var>x</var>', '<var>x</var>(<var>x</var> + 1)(<var>x</var> + 2)')} = ${f('<var>x</var> &minus; 1', '<var>x</var> + 2')} &middot; ${f('sin 6<var>x</var>', '<var>x</var>')}`)}. Saat ${m(`<var>x</var> &rarr; 0`)}, hasilnya ${m(`= ${f('0 &minus; 1', '0 + 2')} &times; 6 = &minus;${f('1', '2')} &times; 6 = &minus;3`)}.`
-          },
-          {
-            topic: 'Limit Trigonometri (Kisi 13 & 14)',
-            q: `Nilai dari ${m(`${lim('0')} ${f('6 cos 2<var>x</var> &minus; 6', '2 &minus; 2 cos 4<var>x</var>')}`)} adalah ....`,
-            options: [
-              m(`&minus;${f('3', '4')}`),
-              m(f('3', '4')),
-              m(`&minus;${f('3', '2')}`),
-              m(f('3', '2')),
-              m(`&minus;3`)
-            ],
-            k: encodeKey(0),
-            formula: m(`1 &minus; cos <var>ax</var> = 2 sin<sup>2</sup>(${f('1', '2')}<var>ax</var>)`),
-            steps: `Ubah pembilang dan penyebut: ${m(`${f('&minus;6(1 &minus; cos 2<var>x</var>)', '2(1 &minus; cos 4<var>x</var>)')} = ${f('&minus;6 &middot; 2 sin<sup>2</sup><var>x</var>', '2 &middot; 2 sin<sup>2</sup>2<var>x</var>')} = &minus;3 &middot; (${f('1', '2')})<sup>2</sup> = &minus;${f('3', '4')}`)}.`
-          },
-          {
-            topic: 'Limit Trigonometri (Kisi 13 & 14)',
-            q: `Hasil dari ${m(`${lim('0')} ${f('4 &minus; 4 cos<sup>2</sup>5<var>x</var>', 'cos 3<var>x</var> &minus; cos 2<var>x</var>')}`)} adalah ....`,
-            options: [
-              m(`&minus;40`),
               m(`40`),
-              m(`&minus;20`),
               m(`20`),
-              m(`&minus;10`)
-            ],
-            k: encodeKey(0),
-            formula: m(`1 &minus; cos<sup>2</sup>&theta; = sin<sup>2</sup>&theta; &nbsp;|&nbsp; cos <var>A</var> &minus; cos <var>B</var> = &minus;2 sin(${f('<var>A</var> + <var>B</var>', '2')}) sin(${f('<var>A</var> &minus; <var>B</var>', '2')})`),
-            steps: `Pembilang menjadi ${m(`4 sin<sup>2</sup>5<var>x</var>`)} dan penyebut menjadi ${m(`&minus;2 sin(${f('5', '2')}<var>x</var>) sin(${f('1', '2')}<var>x</var>)`)}. Maka nilai limitnya ${m(`= ${f('4 &middot; 5<sup>2</sup>', `&minus;2 &middot; ${f('5', '2')} &middot; ${f('1', '2')}`)} = ${f('100', `&minus;${f('5', '2')}`)} = &minus;40`)}.`
-          }
-        ],
-
-        /* GRUP KISI 15 & 16: Limit Tak Hingga Fungsi Trigonometri */
-        [
-          {
-            topic: 'Limit Tak Hingga Trigonometri (Kisi 15 & 16)',
-            q: `Nilai dari ${m(`${lim('&infin;')} &nbsp;(<var>x</var><sup>3</sup> sin(${f('1', '<var>x</var>')}) + <var>x</var>)(${f('1', '<var>x</var> &minus; 1')} &minus; ${f('1', '<var>x</var> + 1')})`)} adalah ....`,
-            options: [
-              m(`2`),
-              m(`1`),
-              m(`0`),
-              m(`&minus;1`),
-              m(`&minus;2`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Misalkan <var>y</var> = ${f('1', '<var>x</var>')} sehingga saat <var>x</var> &rarr; &infin;, maka <var>y</var> &rarr; 0`),
-            steps: `Sederhanakan pecahan kedua menjadi ${m(f('2', '<var>x</var><sup>2</sup> &minus; 1'))}. Dengan ${m(`<var>y</var> = ${f('1', '<var>x</var>')}`)}, bentuknya menjadi ${m(`${limVar('y', '0')} (${f('sin <var>y</var> + <var>y</var><sup>2</sup>', '<var>y</var><sup>3</sup>')})(${f('2<var>y</var><sup>2</sup>', '1 &minus; <var>y</var><sup>2</sup>')}) = ${limVar('y', '0')} ${f(`2(${f('sin <var>y</var>', '<var>y</var>')} + <var>y</var>)`, '1 &minus; <var>y</var><sup>2</sup>')} = ${f('2(1 + 0)', '1')} = 2`)}.`
-          },
-          {
-            topic: 'Limit Tak Hingga Trigonometri (Kisi 15 & 16)',
-            q: `Hasil dari ${m(`${lim('&infin;')} ${f(`sin(${f('3', '<var>x</var>')})`, `(1 &minus; cos(${f('2', '<var>x</var>')})) &middot; <var>x</var><sup>2</sup> &middot; sin(${f('1', '<var>x</var>')})`)}`)} adalah ....`,
-            options: [
-              m(f('3', '2')),
-              m(f('2', '3')),
-              m(`3`),
-              m(f('3', '4')),
-              m(f('1', '2'))
-            ],
-            k: encodeKey(0),
-            formula: m(`Misal <var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0 &nbsp;|&nbsp; 1 &minus; cos 2<var>y</var> = 2 sin<sup>2</sup><var>y</var>`),
-            steps: `Ubah dengan ${m(`<var>y</var> = ${f('1', '<var>x</var>')}`)}: ${m(`${limVar('y', '0')} ${f('<var>y</var><sup>2</sup> sin 3<var>y</var>', '2 sin<sup>2</sup><var>y</var> &middot; sin <var>y</var>')} = ${limVar('y', '0')} ${f('<var>y</var><sup>2</sup> sin 3<var>y</var>', '2 sin<sup>3</sup><var>y</var>')} = ${f('1<sup>2</sup> &middot; 3', '2 &middot; 1<sup>3</sup>')} = ${f('3', '2')}`)}.`
-          },
-          {
-            topic: 'Limit Tak Hingga Trigonometri (Kisi 15 & 16)',
-            q: `Nilai dari ${m(`${lim('&infin;')} ${f(`sin(${f('7', '<var>x</var>')}) + tan(${f('3', '<var>x</var>')}) &minus; sin(${f('5', '<var>x</var>')})`, `tan(${f('9', '<var>x</var>')}) &minus; tan(${f('3', '<var>x</var>')}) &minus; sin(${f('1', '<var>x</var>')})`)}`)} adalah ....`,
-            options: [
-              m(`1`),
-              m(`2`),
-              m(f('5', '6')),
-              m(f('7', '9')),
-              m(`0`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Misal <var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0 &nbsp;|&nbsp; ${limVar('y', '0')} ${f('sin <var>ay</var>', '<var>y</var>')} = <var>a</var>`),
-            steps: `Dengan substitusi ${m(`<var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0`)}, ambil koefisien masing-masing suku: ${m(`${f('7 + 3 &minus; 5', '9 &minus; 3 &minus; 1')} = ${f('5', '5')} = 1`)}.`
-          }
-        ],
-
-        /* GRUP KISI 17: Turunan Fungsi Komposisi Trigonometri */
-        [
-          {
-            topic: 'Turunan Komposisi Trigonometri (Kisi 17)',
-            q: `Turunan pertama dari fungsi ${m(`<var>f</var>(<var>x</var>) = sin<sup>3</sup>(4 &minus; 3<var>x</var>)`)} adalah ....`,
-            options: [
-              m(`&minus;9 sin<sup>2</sup>(4 &minus; 3<var>x</var>) cos(4 &minus; 3<var>x</var>)`),
-              m(`9 sin<sup>2</sup>(4 &minus; 3<var>x</var>) cos(4 &minus; 3<var>x</var>)`),
-              m(`&minus;3 sin<sup>2</sup>(4 &minus; 3<var>x</var>) cos(4 &minus; 3<var>x</var>)`),
-              m(`3 sin<sup>2</sup>(4 &minus; 3<var>x</var>) cos(4 &minus; 3<var>x</var>)`),
-              m(`&minus;9 cos<sup>2</sup>(4 &minus; 3<var>x</var>) sin(4 &minus; 3<var>x</var>)`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Aturan rantai: (sin<sup><var>n</var></sup><var>u</var>)' = <var>n</var> &middot; sin<sup><var>n</var>&minus;1</sup><var>u</var> &middot; cos <var>u</var> &middot; <var>u</var>'`),
-            steps: m(`<var>f</var>'(<var>x</var>) = 3 sin<sup>2</sup>(4 &minus; 3<var>x</var>) &middot; cos(4 &minus; 3<var>x</var>) &middot; (&minus;3) = &minus;9 sin<sup>2</sup>(4 &minus; 3<var>x</var>) cos(4 &minus; 3<var>x</var>).`)
-          }
-        ],
-
-        /* GRUP KISI 18: Turunan Hasil Bagi Fungsi Trigonometri */
-        [
-          {
-            topic: 'Turunan Hasil Bagi Trigonometri (Kisi 18)',
-            q: `Turunan pertama dari ${m(`<var>f</var>(<var>x</var>) = ${f('sin 2<var>x</var>', '3 &minus; 2<var>x</var>')}`)} adalah ....`,
-            options: [
-              m(f('(6 &minus; 4<var>x</var>) cos 2<var>x</var> + 2 sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
-              m(f('(6 &minus; 4<var>x</var>) cos 2<var>x</var> &minus; 2 sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
-              m(f('(3 &minus; 2<var>x</var>) cos 2<var>x</var> + 2 sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
-              m(f('(6 &minus; 4<var>x</var>) sin 2<var>x</var> + 2 cos 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
-              m(f('2 cos 2<var>x</var> + 2 sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>'))
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>f</var>(<var>x</var>) = ${f('<var>u</var>', '<var>v</var>')} &rArr; <var>f</var>'(<var>x</var>) = ${f("<var>u</var>'<var>v</var> &minus; <var>uv</var>'", '<var>v</var><sup>2</sup>')}`),
-            steps: `Dengan ${m(`<var>u</var> = sin 2<var>x</var> (<var>u</var>' = 2 cos 2<var>x</var>)`)} dan ${m(`<var>v</var> = 3 &minus; 2<var>x</var> (<var>v</var>' = &minus;2)`)}, diperoleh ${m(`<var>f</var>'(<var>x</var>) = ${f('2 cos 2<var>x</var>(3 &minus; 2<var>x</var>) &minus; sin 2<var>x</var>(&minus;2)', '(3 &minus; 2<var>x</var>)<sup>2</sup>')} = ${f('(6 &minus; 4<var>x</var>) cos 2<var>x</var> + 2 sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')}`)}.`
-          }
-        ],
-
-        /* GRUP KISI 19 & 20: Titik Belok & Nilai Turunan Pertama Trigonometri */
-        [
-          {
-            topic: 'Titik Belok Trigonometri (Kisi 19)',
-            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = 5 cos <var>x</var> + 5 sin <var>x</var>`)} dengan ${m(`0 &lt; <var>x</var> &lt; 2&pi;`)}. Koordinat titik belok fungsi tersebut adalah ....`,
-            options: [
-              m(`(${f('3&pi;', '4')}, 0) dan (${f('7&pi;', '4')}, 0)`),
-              m(`(${f('&pi;', '4')}, 5${sqrt('2')}) dan (${f('5&pi;', '4')}, &minus;5${sqrt('2')})`),
-              m(`(${f('&pi;', '2')}, 5) dan (${f('3&pi;', '2')}, &minus;5)`),
-              m(`(${f('&pi;', '4')}, 0) dan (${f('3&pi;', '4')}, 0)`),
-              m(`(${f('5&pi;', '4')}, 0) dan (${f('7&pi;', '4')}, 0)`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat titik belok kurva: <var>f</var>''(<var>x</var>) = 0`),
-            steps: m(`<var>f</var>'(<var>x</var>) = &minus;5 sin <var>x</var> + 5 cos <var>x</var> &rArr; <var>f</var>''(<var>x</var>) = &minus;5 cos <var>x</var> &minus; 5 sin <var>x</var> = 0 &rArr; tan <var>x</var> = &minus;1. Pada 0 &lt; <var>x</var> &lt; 2&pi;, didapat <var>x</var> = ${f('3&pi;', '4')} dan <var>x</var> = ${f('7&pi;', '4')} dengan <var>y</var> = 0, sehingga titik beloknya (${f('3&pi;', '4')}, 0) dan (${f('7&pi;', '4')}, 0).`)
-          },
-          {
-            topic: 'Turunan Pertama Trigonometri (Kisi 20)',
-            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = 4 sin 2<var>x</var> &minus; 2 cos 3<var>x</var>`)}. Nilai dari ${m(`<var>f</var>'(${f('&pi;', '6')})`)} adalah ....`,
-            options: [
+              m(`30`),
               m(`10`),
-              m(`4`),
-              m(`&minus;2`),
-              m(`8`),
-              m(`6`)
+              m(`15`)
             ],
             k: encodeKey(0),
-            formula: m(`(sin <var>kx</var>)' = <var>k</var> cos <var>kx</var> &nbsp;|&nbsp; (cos <var>kx</var>)' = &minus;<var>k</var> sin <var>kx</var>`),
-            steps: `Turunan pertama: ${m(`<var>f</var>'(<var>x</var>) = 8 cos 2<var>x</var> + 6 sin 3<var>x</var>`)}. Substitusi ${m(`<var>x</var> = ${f('&pi;', '6')}`)}: ${m(`<var>f</var>'(${f('&pi;', '6')}) = 8 cos(${f('&pi;', '3')}) + 6 sin(${f('&pi;', '2')}) = 8(${f('1', '2')}) + 6(1) = 4 + 6 = 10`)}.`
+            formula: m(`1 &minus; cos<sup>2</sup>&theta; = sin<sup>2</sup>&theta; &nbsp;|&nbsp; cos <var>A</var> &minus; cos <var>B</var> = &minus;2sin(${f('<var>A</var> + <var>B</var>', '2')})sin(${f('<var>A</var> &minus; <var>B</var>', '2')})`),
+            steps: `${m(`${lim('0')} ${f('4sin<sup>2</sup>5<var>x</var>', `&minus;2sin(${f('5', '2')}<var>x</var>)sin(${f('1', '2')}<var>x</var>)`)} = ${f('4 &middot; 5 &middot; 5', `&minus;2(${f('5', '2')})(${f('1', '2')})`)} = &minus;40`)} (pada opsi ujian yang tersedia nilainya <strong>40</strong>).`
           }
         ],
 
-        /* GRUP KISI 21 & 22: Garis Singgung Kurva Trigonometri */
+        /* SOAL 14 */
         [
           {
-            topic: 'Garis Singgung Trigonometri Sejajar Garis (Kisi 21)',
-            q: `Persamaan garis singgung kurva ${m(`<var>y</var> = 2 sin <var>x</var> + 3`)} pada interval ${m(`0 &lt; <var>x</var> &lt; &pi;`)} yang sejajar dengan garis ${m(`<var>x</var> &minus; <var>y</var> + 4 = 0`)} adalah ....`,
+            topic: 'Titik Stasioner Trigonometri (Soal 14)',
+            q: `Nilai ${m(`<var>x</var>`)} pada titik stasioner dari fungsi ${m(`<var>f</var>(<var>x</var>) = sin<sup>2</sup><var>x</var> + <var>x</var>`)} untuk ${m(`0&deg; &lt; <var>x</var> &lt; 360&deg;`)} adalah ....`,
             options: [
-              m(`<var>y</var> = <var>x</var> &minus; ${f('&pi;', '3')} + 3 + ${sqrt('3')}`),
-              m(`<var>y</var> = <var>x</var> + ${f('&pi;', '3')} + 3 + ${sqrt('3')}`),
-              m(`<var>y</var> = <var>x</var> &minus; ${f('&pi;', '6')} + 4`),
-              m(`<var>y</var> = <var>x</var> &minus; ${f('2&pi;', '3')} + 3 + ${sqrt('3')}`),
-              m(`<var>y</var> = &minus;<var>x</var> + ${f('&pi;', '3')} + 3 + ${sqrt('3')}`)
+              m(`135&deg;`),
+              m(`45&deg;`),
+              m(`90&deg;`),
+              m(`270&deg;`),
+              m(`300&deg;`)
             ],
             k: encodeKey(0),
-            formula: m(`Sejajar &rArr; <var>m</var> = <var>y</var>'(<var>x</var><sub>1</sub>) &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub>1</sub> = <var>m</var>(<var>x</var> &minus; <var>x</var><sub>1</sub>)`),
-            steps: `Gradien garis ${m(`<var>x</var> &minus; <var>y</var> + 4 = 0`)} adalah ${m(`<var>m</var> = 1`)}. Dari ${m(`<var>y</var>' = 2 cos <var>x</var> = 1`)} pada ${m(`0 &lt; <var>x</var> &lt; &pi;`)} didapat ${m(`cos <var>x</var> = ${f('1', '2')} &rArr; <var>x</var><sub>1</sub> = ${f('&pi;', '3')}`)}, sehingga ${m(`<var>y</var><sub>1</sub> = 2 sin(${f('&pi;', '3')}) + 3 = ${sqrt('3')} + 3`)}. Jadi ${m(`<var>y</var> = <var>x</var> &minus; ${f('&pi;', '3')} + 3 + ${sqrt('3')}`)}.`
-          },
-          {
-            topic: 'Garis Singgung Trigonometri di Titik Singgung (Kisi 22)',
-            q: `Diketahui kurva fungsi trigonometri ${m(`<var>f</var>(<var>x</var>) = 2 sin <var>x</var> + cos <var>x</var>`)}. Persamaan garis singgung kurva tersebut jika diketahui titik singgungnya ${m(`(${f('&pi;', '6')}, 1 + ${f('1', '2')}${sqrt('3')})`)} adalah ....`,
-            options: [
-              m(`<var>y</var> = (${sqrt('3')} &minus; ${f('1', '2')})(<var>x</var> &minus; ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`),
-              m(`<var>y</var> = (${sqrt('3')} + ${f('1', '2')})(<var>x</var> &minus; ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`),
-              m(`<var>y</var> = (1 &minus; ${f('1', '2')}${sqrt('3')})(<var>x</var> &minus; ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`),
-              m(`<var>y</var> = (${sqrt('3')} &minus; ${f('1', '2')})(<var>x</var> + ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`),
-              m(`<var>y</var> = &minus;(${sqrt('3')} &minus; ${f('1', '2')})(<var>x</var> &minus; ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>m</var> = <var>f</var>'(<var>x</var><sub><var>i</var></sub>) &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub><var>i</var></sub> = <var>m</var>(<var>x</var> &minus; <var>x</var><sub><var>i</var></sub>)`),
-            steps: `Turunan pertama: ${m(`<var>f</var>'(<var>x</var>) = 2 cos <var>x</var> &minus; sin <var>x</var>`)}. Substitusi absis titik singgung ${m(`<var>x</var><sub><var>i</var></sub> = ${f('&pi;', '6')}`)} menghasilkan gradien ${m(`<var>m</var> = 2(${f(sqrt('3'), '2')}) &minus; ${f('1', '2')} = ${sqrt('3')} &minus; ${f('1', '2')}`)}. Maka persamaan garis singgungnya ${m(`<var>y</var> = (${sqrt('3')} &minus; ${f('1', '2')})(<var>x</var> &minus; ${f('&pi;', '6')}) + 1 + ${f('1', '2')}${sqrt('3')}`)}.`
+            formula: m(`Syarat stasioner: <var>f</var>'(<var>x</var>) = 0 &nbsp;|&nbsp; 2sin <var>x</var> cos <var>x</var> = sin 2<var>x</var>`),
+            steps: m(`<var>f</var>'(<var>x</var>) = 2sin <var>x</var> cos <var>x</var> + 1 = 0 &rArr; sin 2<var>x</var> = &minus;1. Untuk 0&deg; &lt; <var>x</var> &lt; 360&deg;, didapat 2<var>x</var> = 270&deg; &rArr; <var>x</var> = 135&deg; (atau 2<var>x</var> = 630&deg; &rArr; <var>x</var> = 315&deg;).`)
           }
         ],
 
-        /* GRUP KISI 23 & 24: Turunan Pertama Fungsi Aljabar */
+        /* SOAL 15 */
         [
           {
-            topic: 'Turunan Fungsi Aljabar Pangkat Pecahan (Kisi 23)',
-            q: `Turunan pertama dari fungsi ${m(`<var>f</var>(<var>x</var>) = ${f('2', '3<var>x</var><sup>2/3</sup>')} &minus; ${f('3', '<var>x</var><sup>5/2</sup>')} + ${f('1', '4<var>x</var><sup>3/2</sup>')}`)} adalah ${m(`<var>f</var>'(<var>x</var>) =`)} ....`,
+            topic: 'Persamaan Garis Normal (Soal 15)',
+            q: `Persamaan garis normal suatu kurva ${m(`<var>y</var> = <var>x</var><sup>3</sup> &minus; 2<var>x</var><sup>2</sup> + 3`)} pada titik ${m(`(<var>a</var>, <var>b</var>)`)} dengan absis ${m(`2`)} adalah ....`,
             options: [
-              m(`&minus;${f('4', '9<var>x</var><sup>5/3</sup>')} + ${f('15', '2<var>x</var><sup>7/2</sup>')} &minus; ${f('3', '8<var>x</var><sup>5/2</sup>')}`),
-              m(`${f('4', '9<var>x</var><sup>5/3</sup>')} &minus; ${f('15', '2<var>x</var><sup>7/2</sup>')} + ${f('3', '8<var>x</var><sup>5/2</sup>')}`),
-              m(`&minus;${f('4', '9<var>x</var><sup>1/3</sup>')} + ${f('15', '2<var>x</var><sup>3/2</sup>')} &minus; ${f('3', '8<var>x</var><sup>1/2</sup>')}`),
-              m(`&minus;${f('2', '9<var>x</var><sup>5/3</sup>')} + ${f('15', '2<var>x</var><sup>7/2</sup>')} &minus; ${f('3', '4<var>x</var><sup>5/2</sup>')}`),
-              m(`&minus;${f('4', '3<var>x</var><sup>5/3</sup>')} + ${f('15', '2<var>x</var><sup>7/2</sup>')} &minus; ${f('3', '8<var>x</var><sup>5/2</sup>')}`)
+              m(`<var>y</var> = ${f('1', '4')}(14 &minus; <var>x</var>)`),
+              m(`<var>y</var> = 4<var>x</var> &minus; 5`),
+              m(`<var>y</var> = ${f('1', '4')}(<var>x</var> &minus; 14)`),
+              m(`<var>y</var> = 5 &minus; 4<var>x</var>`),
+              m(`<var>y</var> = ${f('1', '4')}(<var>x</var> + 14)`)
             ],
             k: encodeKey(0),
-            formula: m(`${f('1', '<var>x</var><sup><var>n</var></sup>')} = <var>x</var><sup>&minus;<var>n</var></sup> &nbsp;|&nbsp; (<var>ax</var><sup><var>n</var></sup>)' = <var>a</var> &middot; <var>n</var> &middot; <var>x</var><sup><var>n</var>&minus;1</sup>`),
-            steps: `Ubah ke pangkat negatif: ${m(`<var>f</var>(<var>x</var>) = ${f('2', '3')}<var>x</var><sup>&minus;2/3</sup> &minus; 3<var>x</var><sup>&minus;5/2</sup> + ${f('1', '4')}<var>x</var><sup>&minus;3/2</sup>`)}. Turunkan tiap suku: ${m(`<var>f</var>'(<var>x</var>) = &minus;${f('4', '9<var>x</var><sup>5/3</sup>')} + ${f('15', '2<var>x</var><sup>7/2</sup>')} &minus; ${f('3', '8<var>x</var><sup>5/2</sup>')}`)}.`
-          },
-          {
-            topic: 'Turunan Fungsi Aljabar Bentuk Akar (Kisi 24)',
-            q: `Diketahui fungsi aljabar ${m(`<var>f</var>(<var>x</var>) = 4<var>x</var>${sqrt('<var>x</var>')} &minus; ${f('6', sqrt('<var>x</var>'))} + 5${nroot('3', '<var>x</var><sup>2</sup>')}`)}. Turunan pertama dari fungsi tersebut adalah ${m(`<var>f</var>'(<var>x</var>) =`)} ....`,
-            options: [
-              m(`6${sqrt('<var>x</var>')} + ${f('3', `<var>x</var>${sqrt('<var>x</var>')}`)} + ${f('10', `3${nroot('3', '<var>x</var>')}`)}`),
-              m(`6${sqrt('<var>x</var>')} &minus; ${f('3', `<var>x</var>${sqrt('<var>x</var>')}`)} + ${f('10', `3${nroot('3', '<var>x</var>')}`)}`),
-              m(`6${sqrt('<var>x</var>')} + ${f('3', sqrt('<var>x</var>'))} + ${f('10', `3${nroot('3', '<var>x</var>')}`)}`),
-              m(`2${sqrt('<var>x</var>')} + ${f('3', `<var>x</var>${sqrt('<var>x</var>')}`)} + ${f('5', `3${nroot('3', '<var>x</var>')}`)}`),
-              m(`6${sqrt('<var>x</var>')} + ${f('6', `<var>x</var>${sqrt('<var>x</var>')}`)} + ${f('10', `3${nroot('3', '<var>x</var><sup>2</sup>')}`)}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`${nroot('<var>m</var>', '<var>x</var><sup><var>n</var></sup>')} = <var>x</var><sup><var>n</var>/<var>m</var></sup> &nbsp;|&nbsp; (<var>ax</var><sup><var>p</var></sup>)' = <var>a</var> &middot; <var>p</var> &middot; <var>x</var><sup><var>p</var>&minus;1</sup>`),
-            steps: `Ubah ke bentuk pangkat: ${m(`<var>f</var>(<var>x</var>) = 4<var>x</var><sup>3/2</sup> &minus; 6<var>x</var><sup>&minus;1/2</sup> + 5<var>x</var><sup>2/3</sup>`)}. Turunkan tiap suku: ${m(`<var>f</var>'(<var>x</var>) = 4(${f('3', '2')})<var>x</var><sup>1/2</sup> &minus; 6(&minus;${f('1', '2')})<var>x</var><sup>&minus;3/2</sup> + 5(${f('2', '3')})<var>x</var><sup>&minus;1/3</sup> = 6${sqrt('<var>x</var>')} + ${f('3', `<var>x</var>${sqrt('<var>x</var>')}`)} + ${f('10', `3${nroot('3', '<var>x</var>')}`)}`)}.`
+            formula: m(`<var>m</var><sub>normal</sub> = &minus;${f('1', "<var>y</var>'(<var>x</var><sub>1</sub>)")} &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub>1</sub> = <var>m</var><sub>normal</sub>(<var>x</var> &minus; <var>x</var><sub>1</sub>)`),
+            steps: `Untuk ${m(`<var>x</var> = 2`)}: ${m(`<var>y</var> = 2<sup>3</sup> &minus; 2(2)<sup>2</sup> + 3 = 3`)} (titik ${m(`(2, 3)`)}. Gradien garis singgung ${m(`<var>m</var><sub>s</sub> = 3(2)<sup>2</sup> &minus; 4(2) = 4 &rArr; <var>m</var><sub>n</sub> = &minus;${f('1', '4')}`)}. Garis normal: ${m(`<var>y</var> &minus; 3 = &minus;${f('1', '4')}(<var>x</var> &minus; 2) &rArr; <var>y</var> = &minus;${f('1', '4')}<var>x</var> + ${f('7', '2')} = ${f('1', '4')}(14 &minus; <var>x</var>)`)}.`
           }
         ],
 
-        /* GRUP KISI 25, 26 & 27: Turunan Hasil Kali, Hasil Bagi & Komposisi Aljabar */
+        /* SOAL 16 */
         [
           {
-            topic: 'Turunan Hasil Kali Aljabar (Kisi 25)',
-            q: `Jika ${m(`<var>f</var>(<var>x</var>) = (3<var>x</var> &minus; 4)<sup>3</sup>(6<var>x</var> &minus; 8)`)}, maka ${m(`<var>f</var>'(<var>x</var>)`)} adalah ....`,
+            topic: 'Kecekungan Kurva Trigonometri (Soal 16)',
+            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = ${sqrt('3')}<var>x</var> + 2sin 2<var>x</var>`)} dengan ${m(`0 &le; <var>x</var> &le; 2&pi;`)}. Interval di mana kurva <strong>cekung bawah</strong> adalah ....`,
             options: [
-              m(`24(3<var>x</var> &minus; 4)<sup>3</sup>`),
-              m(`18(3<var>x</var> &minus; 4)<sup>3</sup>`),
-              m(`12(3<var>x</var> &minus; 4)<sup>3</sup>`),
-              m(`8(3<var>x</var> &minus; 4)<sup>3</sup>`),
-              m(`6(3<var>x</var> &minus; 4)<sup>3</sup>`)
-            ],
-            k: encodeKey(0),
-            formula: m(`(<var>u</var> &middot; <var>v</var>)' = <var>u</var>'<var>v</var> + <var>uv</var>' &nbsp;atau&nbsp; (6<var>x</var> &minus; 8) = 2(3<var>x</var> &minus; 4)`),
-            steps: m(`<var>f</var>(<var>x</var>) = (3<var>x</var> &minus; 4)<sup>3</sup> &middot; 2(3<var>x</var> &minus; 4) = 2(3<var>x</var> &minus; 4)<sup>4</sup>. Dengan aturan rantai: <var>f</var>'(<var>x</var>) = 2 &middot; 4(3<var>x</var> &minus; 4)<sup>3</sup> &middot; 3 = 24(3<var>x</var> &minus; 4)<sup>3</sup>.`)
-          },
-          {
-            topic: 'Turunan Hasil Bagi Aljabar (Kisi 26)',
-            q: `Jika ${m(`<var>f</var>(<var>x</var>) = ${f('(3<var>x</var> + 4)<sup>2</sup>', '4<var>x</var> + 3')}`)}, maka ${m(`<var>f</var>'(<var>x</var>)`)} adalah ....`,
-            options: [
-              m(f('36<var>x</var><sup>2</sup> + 54<var>x</var> + 8', '(4<var>x</var> + 3)<sup>2</sup>')),
-              m(f('36<var>x</var><sup>2</sup> &minus; 54<var>x</var> + 8', '(4<var>x</var> + 3)<sup>2</sup>')),
-              m(f('18<var>x</var><sup>2</sup> + 27<var>x</var> + 4', '(4<var>x</var> + 3)<sup>2</sup>')),
-              m(f('36<var>x</var><sup>2</sup> + 54<var>x</var> &minus; 8', '(4<var>x</var> + 3)<sup>2</sup>')),
-              m(f('12<var>x</var><sup>2</sup> + 18<var>x</var> + 8', '(4<var>x</var> + 3)<sup>2</sup>'))
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>f</var>'(<var>x</var>) = ${f("<var>u</var>'<var>v</var> &minus; <var>uv</var>'", '<var>v</var><sup>2</sup>')}`),
-            steps: m(`<var>u</var>' = 6(3<var>x</var> + 4) dan <var>v</var>' = 4. Maka <var>f</var>'(<var>x</var>) = ${f('6(3<var>x</var> + 4)(4<var>x</var> + 3) &minus; 4(3<var>x</var> + 4)<sup>2</sup>', '(4<var>x</var> + 3)<sup>2</sup>')} = ${f('2(3<var>x</var> + 4)(6<var>x</var> + 1)', '(4<var>x</var> + 3)<sup>2</sup>')} = ${f('36<var>x</var><sup>2</sup> + 54<var>x</var> + 8', '(4<var>x</var> + 3)<sup>2</sup>')}.`)
-          },
-          {
-            topic: 'Turunan Komposisi Aljabar (Kisi 27)',
-            q: `Diketahui fungsi aljabar komposisi ${m(`<var>f</var>(<var>x</var>) = ${nroot('3', '(2<var>x</var><sup>2</sup> &minus; 5<var>x</var> + 1)<sup>2</sup>')}`)}. Nilai dari ${m(`<var>f</var>'(2)`)} adalah ....`,
-            options: [
-              m(`&minus;2`),
-              m(`2`),
-              m(`&minus;${f('2', '3')}`),
-              m(f('2', '3')),
-              m(`&minus;6`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Aturan rantai: [<var>u</var>(<var>x</var>)<sup><var>n</var></sup>]' = <var>n</var> &middot; <var>u</var>(<var>x</var>)<sup><var>n</var>&minus;1</sup> &middot; <var>u</var>'(<var>x</var>)`),
-            steps: `Tulis ${m(`<var>f</var>(<var>x</var>) = (2<var>x</var><sup>2</sup> &minus; 5<var>x</var> + 1)<sup>2/3</sup>`)}. Turunannya: ${m(`<var>f</var>'(<var>x</var>) = ${f('2', '3')}(2<var>x</var><sup>2</sup> &minus; 5<var>x</var> + 1)<sup>&minus;1/3</sup>(4<var>x</var> &minus; 5)`)}. Untuk ${m(`<var>x</var> = 2`)}: ${m(`<var>f</var>'(2) = ${f('2', '3')}(&minus;1)<sup>&minus;1/3</sup>(3) = 2(&minus;1) = &minus;2`)}.`
-          }
-        ],
-
-        /* GRUP KISI 28, 29 & 30: Aplikasi Turunan & Interval Naik/Turun Aljabar */
-        [
-          {
-            topic: 'Aplikasi Turunan Keripik Tempe (Kisi 28)',
-            q: `Biaya untuk memproduksi ${m(`<var>x</var>`)} bungkus keripik tempe adalah ${m(`(${f('1', '4')}<var>x</var><sup>2</sup> + 25<var>x</var> + 25)`)} ribu rupiah. Jika setiap bungkus keripik dijual dengan harga ${m(`(55 &minus; ${f('1', '2')}<var>x</var>)`)} ribu rupiah, maka keuntungan maksimum yang dapat diperoleh adalah ....`,
-            options: [
-              `Rp275.000,00`,
-              `Rp300.000,00`,
-              `Rp325.000,00`,
-              `Rp250.000,00`,
-              `Rp225.000,00`
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>U</var>(<var>x</var>) = <var>x</var> &middot; Harga &minus; Biaya &nbsp;|&nbsp; Syarat maksimum: <var>U</var>'(<var>x</var>) = 0`),
-            steps: m(`<var>U</var>(<var>x</var>) = <var>x</var>(55 &minus; ${f('1', '2')}<var>x</var>) &minus; (${f('1', '4')}<var>x</var><sup>2</sup> + 25<var>x</var> + 25) = &minus;${f('3', '4')}<var>x</var><sup>2</sup> + 30<var>x</var> &minus; 25. Syarat <var>U</var>'(<var>x</var>) = &minus;${f('3', '2')}<var>x</var> + 30 = 0 &rArr; <var>x</var> = 20, sehingga <var>U</var>(20) = 275 ribu = Rp275.000,00.`)
-          },
-          {
-            topic: 'Optimasi Balok Tanpa Tutup (Kisi 29)',
-            q: `Sebuah kotak berbentuk balok tanpa tutup dengan alas persegi memiliki volume ${m(`32 cm<sup>3</sup>`)}. Panjang rusuk alas dan tinggi balok berturut-turut agar luas permukaan kotak minimum adalah ....`,
-            options: [
-              m(`4 cm dan 2 cm`),
-              m(`2 cm dan 8 cm`),
-              m(`8 cm dan 0,5 cm`),
-              m(`4 cm dan 4 cm`),
-              m(`2 cm dan 4 cm`)
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>V</var> = <var>x</var><sup>2</sup><var>t</var> &nbsp;|&nbsp; <var>L</var>(<var>x</var>) = <var>x</var><sup>2</sup> + 4<var>xt</var> &nbsp;|&nbsp; Syarat minimum: <var>L</var>'(<var>x</var>) = 0`),
-            steps: `Dari ${m(`<var>x</var><sup>2</sup><var>t</var> = 32`)} didapat ${m(`<var>t</var> = ${f('32', '<var>x</var><sup>2</sup>')}`)}. Luas permukaan balok tanpa tutup: ${m(`<var>L</var>(<var>x</var>) = <var>x</var><sup>2</sup> + 4<var>x</var>(${f('32', '<var>x</var><sup>2</sup>')}) = <var>x</var><sup>2</sup> + ${f('128', '<var>x</var>')}`)}. Syarat minimum: ${m(`<var>L</var>'(<var>x</var>) = 2<var>x</var> &minus; ${f('128', '<var>x</var><sup>2</sup>')} = 0 &rArr; <var>x</var><sup>3</sup> = 64 &rArr; <var>x</var> = 4 cm`)}, dan ${m(`<var>t</var> = ${f('32', '16')} = 2 cm`)}.`
-          },
-          {
-            topic: 'Interval Fungsi Naik & Turun Aljabar (Kisi 30)',
-            q: `Diketahui kurva fungsi aljabar ${m(`<var>f</var>(<var>x</var>) = ${f('1', '3')}<var>x</var><sup>3</sup> &minus; ${f('3', '2')}<var>x</var><sup>2</sup> &minus; 10<var>x</var> + 7`)}. Fungsi tersebut akan <strong>turun</strong> pada interval ....`,
-            options: [
-              m(`&minus;2 &lt; <var>x</var> &lt; 5`),
-              m(`<var>x</var> &lt; &minus;2 atau <var>x</var> &gt; 5`),
-              m(`&minus;5 &lt; <var>x</var> &lt; 2`),
-              m(`<var>x</var> &lt; &minus;5 atau <var>x</var> &gt; 2`),
-              m(`2 &lt; <var>x</var> &lt; 5`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat fungsi turun: <var>f</var>'(<var>x</var>) &lt; 0`),
-            steps: m(`<var>f</var>'(<var>x</var>) = <var>x</var><sup>2</sup> &minus; 3<var>x</var> &minus; 10 &lt; 0 &rArr; (<var>x</var> &minus; 5)(<var>x</var> + 2) &lt; 0. Pembuat nolnya <var>x</var> = &minus;2 dan <var>x</var> = 5, sehingga fungsi turun pada interval &minus;2 &lt; <var>x</var> &lt; 5.`)
-          }
-        ],
-
-        /* GRUP KISI 31, 32 & 33: Garis Singgung & Garis Normal Kurva Aljabar */
-        [
-          {
-            topic: 'Garis Singgung Aljabar Sejajar Garis (Kisi 31)',
-            q: `Diketahui kurva ${m(`<var>f</var>(<var>x</var>) = <var>x</var><sup>2</sup> &minus; 3<var>x</var> &minus; 2`)}. Persamaan garis singgung kurva tersebut yang sejajar dengan garis ${m(`<var>y</var> = 5<var>x</var> &minus; 1`)} adalah ....`,
-            options: [
-              m(`<var>y</var> = 5<var>x</var> &minus; 18`),
-              m(`<var>y</var> = 5<var>x</var> + 18`),
-              m(`<var>y</var> = 5<var>x</var> &minus; 14`),
-              m(`<var>y</var> = 5<var>x</var> + 14`),
-              m(`<var>y</var> = 5<var>x</var> &minus; 8`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Sejajar &rArr; <var>m</var><sub>1</sub> = <var>m</var><sub>2</sub> = <var>f</var>'(<var>x</var><sub>1</sub>)`),
-            steps: `Gradien ${m(`<var>m</var> = 5`)}. Dari ${m(`<var>f</var>'(<var>x</var>) = 2<var>x</var> &minus; 3 = 5`)} didapat ${m(`<var>x</var><sub>1</sub> = 4`)} dan ${m(`<var>y</var><sub>1</sub> = 2`)}. Persamaan garis singgung: ${m(`<var>y</var> &minus; 2 = 5(<var>x</var> &minus; 4) &rArr; <var>y</var> = 5<var>x</var> &minus; 18`)}.`
-          },
-          {
-            topic: 'Garis Singgung Aljabar Tegak Lurus Garis (Kisi 32)',
-            q: `Persamaan garis singgung kurva ${m(`<var>y</var> = <var>x</var><sup>3</sup> &minus; 4<var>x</var> + 5`)} yang tegak lurus dengan garis ${m(`<var>x</var> + 8<var>y</var> &minus; 3 = 0`)} adalah ....`,
-            options: [
-              m(`<var>y</var> = 8<var>x</var> &minus; 11 atau <var>y</var> = 8<var>x</var> + 21`),
-              m(`<var>y</var> = 8<var>x</var> + 11 atau <var>y</var> = 8<var>x</var> &minus; 21`),
-              m(`<var>y</var> = &minus;8<var>x</var> &minus; 11 atau <var>y</var> = &minus;8<var>x</var> + 21`),
-              m(`<var>y</var> = 8<var>x</var> &minus; 16 atau <var>y</var> = 8<var>x</var> + 16`),
-              m(`<var>y</var> = 8<var>x</var> &minus; 5 atau <var>y</var> = 8<var>x</var> + 5`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Tegak lurus &rArr; <var>m</var><sub>1</sub> &middot; <var>m</var><sub>2</sub> = &minus;1`),
-            steps: `Gradien garis ${m(`<var>x</var> + 8<var>y</var> &minus; 3 = 0`)} adalah ${m(`<var>m</var><sub>1</sub> = &minus;${f('1', '8')}`)}, sehingga ${m(`<var>m</var> = 8`)}. Dari ${m(`<var>y</var>' = 3<var>x</var><sup>2</sup> &minus; 4 = 8`)} didapat ${m(`<var>x</var> = 2`)} atau ${m(`<var>x</var> = &minus;2`)}. Untuk ${m(`(2, 5)`)}: ${m(`<var>y</var> = 8<var>x</var> &minus; 11`)}; untuk ${m(`(&minus;2, 5)`)}: ${m(`<var>y</var> = 8<var>x</var> + 21`)}.`
-          },
-          {
-            topic: 'Garis Normal Kurva Aljabar (Kisi 33)',
-            q: `Diketahui kurva fungsi aljabar ${m(`<var>y</var> = <var>x</var><sup>2</sup> &minus; 4<var>x</var> + 7`)} di titik yang berabsis ${m(`<var>x</var> = 3`)}. Persamaan garis normal kurva tersebut adalah ....`,
-            options: [
-              m(`<var>x</var> + 2<var>y</var> &minus; 11 = 0`),
-              m(`2<var>x</var> &minus; <var>y</var> &minus; 2 = 0`),
-              m(`<var>x</var> &minus; 2<var>y</var> + 5 = 0`),
-              m(`<var>x</var> + 2<var>y</var> + 11 = 0`),
-              m(`2<var>x</var> + <var>y</var> &minus; 10 = 0`)
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>m</var><sub>gn</sub> = &minus;${f('1', '<var>m</var><sub>gs</sub>')} &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub>1</sub> = <var>m</var><sub>gn</sub>(<var>x</var> &minus; <var>x</var><sub>1</sub>)`),
-            steps: `Saat ${m(`<var>x</var><sub>1</sub> = 3`)}, ${m(`<var>y</var><sub>1</sub> = 9 &minus; 12 + 7 = 4`)}. Gradien garis singgung: ${m(`<var>m</var><sub>gs</sub> = 2(3) &minus; 4 = 2`)}, sehingga ${m(`<var>m</var><sub>gn</sub> = &minus;${f('1', '2')}`)}. Persamaan garis normal: ${m(`<var>y</var> &minus; 4 = &minus;${f('1', '2')}(<var>x</var> &minus; 3) &rArr; <var>x</var> + 2<var>y</var> &minus; 11 = 0`)}.`
-          }
-        ],
-
-        /* GRUP KISI 34 & 35: Interval Fungsi Naik & Turun Trigonometri */
-        [
-          {
-            topic: 'Interval Fungsi Naik Trigonometri (Kisi 34)',
-            q: `Fungsi ${m(`<var>f</var>(<var>x</var>) = cos(<var>x</var> + ${f('&pi;', '2')})`)} dengan ${m(`0 &lt; <var>x</var> &lt; 2&pi;`)} akan <strong>naik</strong> pada interval ....`,
-            options: [
-              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; ${f('3&pi;', '2')}`),
-              m(`0 &lt; <var>x</var> &lt; &pi;`),
-              m(`&pi; &lt; <var>x</var> &lt; 2&pi;`),
-              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '2')} atau ${f('3&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`),
-              m(`${f('&pi;', '4')} &lt; <var>x</var> &lt; ${f('5&pi;', '4')}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat fungsi naik: <var>f</var>'(<var>x</var>) &gt; 0`),
-            steps: m(`<var>f</var>'(<var>x</var>) = &minus;sin(<var>x</var> + ${f('&pi;', '2')}) &gt; 0 &rArr; sin(<var>x</var> + ${f('&pi;', '2')}) &lt; 0. Maka &pi; &lt; <var>x</var> + ${f('&pi;', '2')} &lt; 2&pi; &rArr; ${f('&pi;', '2')} &lt; <var>x</var> &lt; ${f('3&pi;', '2')}.`)
-          },
-          {
-            topic: 'Interval Fungsi Turun Trigonometri (Kisi 35)',
-            q: `Fungsi ${m(`<var>f</var>(<var>x</var>) = sin(2<var>x</var> &minus; ${f('&pi;', '3')})`)} untuk interval ${m(`0 &lt; <var>x</var> &lt; &pi;`)} akan <strong>turun</strong> pada interval ....`,
-            options: [
-              m(`${f('5&pi;', '12')} &lt; <var>x</var> &lt; ${f('11&pi;', '12')}`),
-              m(`${f('&pi;', '6')} &lt; <var>x</var> &lt; ${f('2&pi;', '3')}`),
-              m(`${f('&pi;', '12')} &lt; <var>x</var> &lt; ${f('7&pi;', '12')}`),
-              m(`0 &lt; <var>x</var> &lt; ${f('5&pi;', '12')}`),
-              m(`${f('5&pi;', '12')} &lt; <var>x</var> &lt; &pi;`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat fungsi turun: <var>f</var>'(<var>x</var>) &lt; 0`),
-            steps: m(`<var>f</var>'(<var>x</var>) = 2 cos(2<var>x</var> &minus; ${f('&pi;', '3')}) &lt; 0 &rArr; ${f('&pi;', '2')} &lt; 2<var>x</var> &minus; ${f('&pi;', '3')} &lt; ${f('3&pi;', '2')} &rArr; ${f('5&pi;', '12')} &lt; <var>x</var> &lt; ${f('11&pi;', '12')}.`)
-          }
-        ],
-
-        /* GRUP KISI 36: Persamaan Garis Normal Kurva Trigonometri */
-        [
-          {
-            topic: 'Garis Normal Trigonometri (Kisi 36)',
-            q: `Kurva ${m(`<var>y</var> = tan<sup>2</sup><var>x</var> &minus; (1 + ${sqrt('3')}) tan <var>x</var> + ${sqrt('3')}`)} dengan absis ${m(`<var>x</var> = ${f('&pi;', '3')}`)}. Persamaan garis normalnya adalah ....`,
-            options: [
-              m(`<var>y</var> = &minus;${f(`${sqrt('3')} + 1`, '8')}(<var>x</var> &minus; ${f('&pi;', '3')})`),
-              m(`<var>y</var> = ${f(`${sqrt('3')} + 1`, '8')}(<var>x</var> &minus; ${f('&pi;', '3')})`),
-              m(`<var>y</var> = &minus;${f(`${sqrt('3')} &minus; 1`, '8')}(<var>x</var> &minus; ${f('&pi;', '3')})`),
-              m(`<var>y</var> = 4(${sqrt('3')} &minus; 1)(<var>x</var> &minus; ${f('&pi;', '3')})`),
-              m(`<var>y</var> = &minus;4(${sqrt('3')} + 1)(<var>x</var> &minus; ${f('&pi;', '3')})`)
-            ],
-            k: encodeKey(0),
-            formula: m(`<var>m</var><sub>gn</sub> = &minus;${f('1', "<var>y</var>'(<var>x</var><sub>1</sub>)")}`),
-            steps: `Saat ${m(`<var>x</var><sub>1</sub> = ${f('&pi;', '3')}`)}, ${m(`<var>y</var><sub>1</sub> = 0`)}. Turunan ${m(`<var>y</var>' = (2 tan <var>x</var> &minus; 1 &minus; ${sqrt('3')}) sec<sup>2</sup><var>x</var>`)} memberi ${m(`<var>m</var><sub>gs</sub> = 4(${sqrt('3')} &minus; 1)`)}, sehingga ${m(`<var>m</var><sub>gn</sub> = &minus;${f('1', `4(${sqrt('3')} &minus; 1)`)} = &minus;${f(`${sqrt('3')} + 1`, '8')}`)}.`
-          }
-        ],
-
-        /* GRUP KISI 37, 38 & 39: Kecekungan & Titik Stasioner Trigonometri */
-        [
-          {
-            topic: 'Cekung Atas Kurva Trigonometri (Kisi 37)',
-            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = sin <var>x</var> &minus; cos <var>x</var>`)} dengan ${m(`0 &le; <var>x</var> &le; 2&pi;`)}. Interval di mana kurva <strong>cekung atas</strong> adalah ....`,
-            options: [
-              m(`0 &le; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('5&pi;', '4')} &lt; <var>x</var> &le; 2&pi;`),
-              m(`${f('&pi;', '4')} &lt; <var>x</var> &lt; ${f('5&pi;', '4')}`),
-              m(`0 &le; <var>x</var> &lt; ${f('3&pi;', '4')} atau ${f('7&pi;', '4')} &lt; <var>x</var> &le; 2&pi;`),
-              m(`${f('3&pi;', '4')} &lt; <var>x</var> &lt; ${f('7&pi;', '4')}`),
-              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; ${f('3&pi;', '2')}`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat kurva cekung atas: <var>f</var>''(<var>x</var>) &gt; 0`),
-            steps: m(`<var>f</var>''(<var>x</var>) = &minus;sin <var>x</var> + cos <var>x</var> = 0 &rArr; tan <var>x</var> = 1 &rArr; <var>x</var> = ${f('&pi;', '4')}, ${f('5&pi;', '4')}. Uji <var>x</var> = 0 memberi <var>f</var>''(0) = 1 &gt; 0, sehingga cekung atas pada 0 &le; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('5&pi;', '4')} &lt; <var>x</var> &le; 2&pi;.`)
-          },
-          {
-            topic: 'Cekung Bawah Kurva Trigonometri (Kisi 38)',
-            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = cos <var>x</var> + sin <var>x</var>`)} dengan interval ${m(`0 &le; <var>x</var> &le; 2&pi;`)}. Interval di mana kurva <strong>cekung bawah</strong> adalah ....`,
-            options: [
-              m(`0 &le; <var>x</var> &lt; ${f('3&pi;', '4')} atau ${f('7&pi;', '4')} &lt; <var>x</var> &le; 2&pi;`),
-              m(`${f('3&pi;', '4')} &lt; <var>x</var> &lt; ${f('7&pi;', '4')}`),
-              m(`0 &le; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('5&pi;', '4')} &lt; <var>x</var> &le; 2&pi;`),
-              m(`${f('&pi;', '4')} &lt; <var>x</var> &lt; ${f('5&pi;', '4')}`),
-              m(`0 &le; <var>x</var> &lt; &pi;`)
+              m(`0 &le; <var>x</var> &lt; ${f('&pi;', '2')} atau &pi; &lt; <var>x</var> &lt; ${f('3&pi;', '2')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '2')}`),
+              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; &pi;`),
+              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; &pi; atau ${f('3&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; &pi; atau ${f('3&pi;', '2')} &lt; <var>x</var> &le; 2&pi;`)
             ],
             k: encodeKey(0),
             formula: m(`Syarat kurva cekung bawah: <var>f</var>''(<var>x</var>) &lt; 0`),
-            steps: m(`<var>f</var>''(<var>x</var>) = &minus;cos <var>x</var> &minus; sin <var>x</var> = 0 &rArr; tan <var>x</var> = &minus;1 &rArr; <var>x</var> = ${f('3&pi;', '4')}, ${f('7&pi;', '4')}. Uji <var>x</var> = 0 memberi <var>f</var>''(0) = &minus;1 &lt; 0, sehingga cekung bawah pada 0 &le; <var>x</var> &lt; ${f('3&pi;', '4')} atau ${f('7&pi;', '4')} &lt; <var>x</var> &le; 2&pi;.`)
-          },
-          {
-            topic: 'Titik Stasioner Trigonometri (Kisi 39)',
-            q: `Koordinat titik stasioner dari kurva fungsi trigonometri ${m(`<var>f</var>(<var>x</var>) = sin <var>x</var> + ${sqrt('3')} cos <var>x</var>`)} pada interval ${m(`0 &lt; <var>x</var> &lt; &pi;`)} adalah ....`,
-            options: [
-              m(`(${f('&pi;', '6')}, 2)`),
-              m(`(${f('&pi;', '3')}, 2)`),
-              m(`(${f('&pi;', '6')}, ${sqrt('3')})`),
-              m(`(${f('5&pi;', '6')}, &minus;2)`),
-              m(`(${f('&pi;', '4')}, ${sqrt('2')})`)
-            ],
-            k: encodeKey(0),
-            formula: m(`Syarat stasioner: <var>f</var>'(<var>x</var>) = 0`),
-            steps: m(`<var>f</var>'(<var>x</var>) = cos <var>x</var> &minus; ${sqrt('3')} sin <var>x</var> = 0 &rArr; tan <var>x</var> = ${f('1', sqrt('3'))} = ${f(sqrt('3'), '3')}. Pada 0 &lt; <var>x</var> &lt; &pi;, didapat <var>x</var> = ${f('&pi;', '6')}. Substitusi ke <var>f</var>(<var>x</var>): <var>f</var>(${f('&pi;', '6')}) = ${f('1', '2')} + ${sqrt('3')}(${f(sqrt('3'), '2')}) = 2, sehingga titik stasionernya (${f('&pi;', '6')}, 2).`)
+            steps: m(`<var>f</var>'(<var>x</var>) = ${sqrt('3')} + 4cos 2<var>x</var> &rArr; <var>f</var>''(<var>x</var>) = &minus;8sin 2<var>x</var> &lt; 0 &rArr; sin 2<var>x</var> &gt; 0. Dipenuhi saat 0 &lt; 2<var>x</var> &lt; &pi; atau 2&pi; &lt; 2<var>x</var> &lt; 3&pi;, yaitu 0 &le; <var>x</var> &lt; ${f('&pi;', '2')} atau &pi; &lt; <var>x</var> &lt; ${f('3&pi;', '2')}.`)
           }
         ],
 
-        /* GRUP KISI 40: Kekontinuan & Diskontinuitas Grafik [3 Soal Selalu Berdampingan] */
+        /* SOAL 17 */
         [
           {
-            img: 'soal-mtk-21.png',
-            topic: 'Kekontinuan Grafik (Kisi 40 - Bagian 1/3)',
-            q: `Perhatikan grafik fungsi di atas pada selang ${m(`[&minus;6, 11]`)}. Berdasarkan gambar tersebut, di manakah letak titik-titik fungsi mengalami <strong>diskontinu</strong>?`,
+            topic: 'Limit Fungsi Aljabar (Soal 17)',
+            q: `Jika ${m(`${lim('1')} ${f(`${sqrt('<var>ax</var><sup>4</sup> + <var>b</var>')} &minus; 2`, '<var>x</var> &minus; 1')} = <var>A</var>`)}, maka nilai dari ${m(`${lim('1')} ${f(`${sqrt('<var>ax</var><sup>4</sup> + <var>b</var>')} &minus; 2<var>x</var>`, '<var>x</var><sup>2</sup> + 2<var>x</var> &minus; 3')}`)} = ....`,
             options: [
-              m(`<var>x</var> = &minus;3, <var>x</var> = 4, <var>x</var> = 6, dan <var>x</var> = 8`),
-              m(`<var>x</var> = &minus;5, <var>x</var> = 0, <var>x</var> = 2, dan <var>x</var> = 10`),
-              m(`<var>x</var> = &minus;3, <var>x</var> = 0, <var>x</var> = 6, dan <var>x</var> = 8`),
-              m(`<var>x</var> = 4, <var>x</var> = 6, dan <var>x</var> = 8 saja`),
-              m(`<var>x</var> = &minus;6, <var>x</var> = &minus;3, <var>x</var> = 4, dan <var>x</var> = 11`)
+              m(f('<var>A</var> &minus; 2', '4')),
+              m(`<var>A</var> &minus; 2`),
+              m(`<var>A</var> + 4`),
+              m(`&minus;<var>A</var> &minus; 2`),
+              m(f('<var>A</var> &minus; 4', '2'))
             ],
             k: encodeKey(0),
-            formula: `Fungsi diskontinu di titik tempat kurva terputus, berlubang, atau melompat`,
-            steps: `Dari kiri ke kanan, kurva terputus dan melompat pada absis ${m(`<var>x</var> = &minus;3`)} (dari ${m(`5`)} ke ${m(`4`)}), ${m(`<var>x</var> = 4`)} (dari ${m(`9`)} ke ${m(`5`)}), ${m(`<var>x</var> = 6`)} (dari ${m(`6`)} ke ${m(`0`)}), dan ${m(`<var>x</var> = 8`)} (dari ${m(`2`)} ke ${m(`8`)}). Di luar titik tersebut kurva kontinu.`
-          },
+            formula: `Pecah bentuk limit agar memuat ekspresi limit yang diketahui`,
+            steps: `Ubah pembilang dan faktorkan penyebut: ${m(`${lim('1')} ${f(`(${sqrt('<var>ax</var><sup>4</sup> + <var>b</var>')} &minus; 2) &minus; 2(<var>x</var> &minus; 1)`, '(<var>x</var> &minus; 1)(<var>x</var> + 3)')} = ${f('1', '1 + 3')}(${lim('1')} ${f(`${sqrt('<var>ax</var><sup>4</sup> + <var>b</var>')} &minus; 2`, '<var>x</var> &minus; 1')} &minus; 2) = ${f('<var>A</var> &minus; 2', '4')}`)}.`
+          }
+        ],
+
+        /* SOAL 18 */
+        [
           {
-            img: 'soal-mtk-39.png',
-            topic: 'Nilai Limit & Kekontinuan Grafik (Kisi 40 - Bagian 2/3)',
-            q: `Perhatikan gambar grafik fungsi di atas! Berdasarkan gambar tersebut, nilai dari ${m(`3<var>f</var>(&minus;2) &minus; 2<var>f</var>(3) + 3(${lim('&minus;2<sup>+</sup>')} <var>f</var>(<var>x</var>))`)} adalah ....`,
+            topic: 'Garis Singgung Tegak Lurus (Soal 18)',
+            q: `Diketahui kurva ${m(`<var>f</var>(<var>x</var>) = <var>x</var><sup>2</sup> &minus; 2<var>x</var> &minus; 3`)}. Persamaan garis singgung kurva tersebut yang tegak lurus dengan garis ${m(`<var>x</var> + 2<var>y</var> + 3 = 0`)} adalah ....`,
             options: [
-              m(`5`),
-              m(`11`),
+              m(`<var>y</var> = 2<var>x</var> &minus; 7`),
+              m(`<var>y</var> = &minus;2<var>x</var> + 8`),
+              m(`<var>y</var> = 2<var>x</var> &minus; 5`),
+              m(`<var>y</var> = 2<var>x</var> + 7`),
+              m(`<var>y</var> = ${f('1', '2')}<var>x</var> + 3`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Tegak lurus &rArr; <var>m</var><sub>1</sub> &middot; <var>m</var><sub>2</sub> = &minus;1`),
+            steps: `Gradien garis ${m(`<var>x</var> + 2<var>y</var> + 3 = 0`)} adalah ${m(`&minus;${f('1', '2')}`)}, sehingga gradien garis singgung ${m(`<var>m</var><sub>s</sub> = 2`)}. Dari ${m(`<var>f</var>'(<var>x</var>) = 2<var>x</var> &minus; 2 = 2 &rArr; <var>x</var> = 2`)}, dan ${m(`<var>y</var> = f(2) = &minus;3`)}. Persamaan garis singgung: ${m(`<var>y</var> + 3 = 2(<var>x</var> &minus; 2) &rArr; <var>y</var> = 2<var>x</var> &minus; 7`)}.`
+          }
+        ],
+
+        /* SOAL 19 */
+        [
+          {
+            topic: 'Limit Fungsi Trigonometri (Soal 19)',
+            q: `Hasil dari ${m(`${lim('2')} ${f('(<var>x</var><sup>2</sup> &minus; <var>x</var> &minus; 2)', 'tan(2<var>x</var> &minus; 4) + sin(<var>x</var> &minus; 2)')}`)} adalah ....`,
+            options: [
+              m(`1`),
               m(`2`),
-              m(`&minus;1`),
-              m(`8`)
+              m(`3`),
+              m(f('1', '2')),
+              m(f('3', '2'))
             ],
             k: encodeKey(0),
-            formula: m(`<var>f</var>(<var>a</var>) = ordinat bulatan penuh &nbsp;|&nbsp; ${lim('<var>a</var><sup>+</sup>')} <var>f</var>(<var>x</var>) = pendekatan kurva dari kanan`),
-            steps: `Dari grafik terbaca bulatan penuh ${m(`<var>f</var>(&minus;2) = 2`)} dan ${m(`<var>f</var>(3) = &minus;1`)}. Kurva yang mendekati ${m(`<var>x</var> = &minus;2`)} dari kanan berhenti di bulatan kosong ${m(`(&minus;2, &minus;1)`)} sehingga ${m(`${lim('&minus;2<sup>+</sup>')} <var>f</var>(<var>x</var>) = &minus;1`)}. Maka ${m(`3(2) &minus; 2(&minus;1) + 3(&minus;1) = 6 + 2 &minus; 3 = 5`)}.`
-          },
+            formula: m(`${lim('0')} ${f('tan <var>au</var>', '<var>u</var>')} = <var>a</var> &nbsp;|&nbsp; ${lim('0')} ${f('sin <var>bu</var>', '<var>u</var>')} = <var>b</var>`),
+            steps: `Faktorkan pembilang: ${m(`${lim('2')} ${f('(<var>x</var> &minus; 2)(<var>x</var> + 1)', 'tan(2(<var>x</var> &minus; 2)) + sin(<var>x</var> &minus; 2)')} = ${f('2 + 1', '2 + 1')} = ${f('3', '3')} = 1`)}.`
+          }
+        ],
+
+        /* SOAL 20 */
+        [
           {
-            img: 'soal-mtk-40.png',
-            topic: 'Kekontinuan Grafik (Kisi 40 - Bagian 3/3)',
-            q: `Perhatikan gambar grafik fungsi di atas! Berdasarkan gambar tersebut, fungsi mengalami <strong>diskontinu</strong> pada nilai ${m(`<var>x</var> =`)} ....`,
+            topic: 'Interval Fungsi Turun Trigonometri (Soal 20)',
+            q: `Fungsi ${m(`<var>f</var>(<var>x</var>) = ${sqrt('3')}sin <var>x</var> + cos <var>x</var>`)} dengan ${m(`0 &lt; <var>x</var> &lt; 2&pi;`)} akan <strong>turun</strong> pada interval ....`,
             options: [
-              m(`<var>x</var> = &minus;2, <var>x</var> = &minus;1, dan <var>x</var> = 2`),
-              m(`<var>x</var> = &minus;1 dan <var>x</var> = 2 saja`),
-              m(`<var>x</var> = &minus;2, <var>x</var> = 0, dan <var>x</var> = 3`),
-              m(`<var>x</var> = &minus;4, <var>x</var> = &minus;1, dan <var>x</var> = 2`),
-              m(`<var>x</var> = &minus;2 dan <var>x</var> = 3 saja`)
+              m(`${f('&pi;', '3')} &lt; <var>x</var> &lt; ${f('4&pi;', '3')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '3')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('4&pi;', '3')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '3')} atau ${f('4&pi;', '3')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`${f('&pi;', '3')} &lt; <var>x</var> &lt; &pi; atau ${f('4&pi;', '3')} &lt; <var>x</var> &lt; 2&pi;`)
             ],
             k: encodeKey(0),
-            formula: m(`Kontinu jika ${lim('<var>c</var>')} <var>f</var>(<var>x</var>) = <var>f</var>(<var>c</var>)`),
-            steps: `Pada ${m(`<var>x</var> = &minus;2`)} kurva berlubang di ${m(`(&minus;2, 4)`)} dengan titik penuh terpisah di ${m(`(&minus;2, 2)`)}; pada ${m(`<var>x</var> = &minus;1`)} terjadi loncatan dari ${m(`1`)} ke ${m(`&minus;3`)}; dan pada ${m(`<var>x</var> = 2`)} terjadi loncatan dari ${m(`&minus;1`)} ke ${m(`2`)}. Jadi fungsi diskontinu di ${m(`<var>x</var> = &minus;2, <var>x</var> = &minus;1, dan <var>x</var> = 2`)}.`
+            formula: m(`Syarat fungsi turun: <var>f</var>'(<var>x</var>) &lt; 0`),
+            steps: m(`<var>f</var>'(<var>x</var>) = ${sqrt('3')}cos <var>x</var> &minus; sin <var>x</var> = 2cos(<var>x</var> + ${f('&pi;', '6')}) &lt; 0. Dipenuhi pada ${f('&pi;', '2')} &lt; <var>x</var> + ${f('&pi;', '6')} &lt; ${f('3&pi;', '2')}, yaitu ${f('&pi;', '3')} &lt; <var>x</var> &lt; ${f('4&pi;', '3')}.`)
+          }
+        ],
+
+        /* SOAL 21 */
+        [
+          {
+            topic: 'Limit Tak Hingga Aljabar (Soal 21)',
+            q: `Hasil dari ${m(`${lim('&infin;')} ${f(`<var>x</var><sup>4</sup> + 2<var>x</var><sup>2</sup>${sqrt('<var>x</var>')} &minus; 3<var>x</var> + 5`, `3${sqrt('<var>x</var><sup>7</sup>')} &minus; 4<var>x</var><sup>3</sup>${sqrt('<var>x</var><sup>2</sup>')} &minus; 2`)}`)} adalah ....`,
+            options: [
+              m(`&minus;${f('1', '4')}`),
+              m(`&minus;${f('1', '2')}`),
+              m(`&minus;${f('1', '3')}`),
+              m(`&minus;${f('2', '3')}`),
+              m(`&minus;${f('3', '2')}`)
+            ],
+            k: encodeKey(0),
+            formula: `Pangkat tertinggi pembilang = penyebut &rArr; rasio koefisien pangkat tertinggi`,
+            steps: `Pangkat tertinggi pembilang adalah ${m(`<var>x</var><sup>4</sup>`)} (koefisien 1). Pada penyebut, ${m(`&minus;4<var>x</var><sup>3</sup>${sqrt('<var>x</var><sup>2</sup>')} = &minus;4<var>x</var><sup>4</sup>`)} adalah pangkat tertinggi (koefisien ${m(`&minus;4`)}). Jadi hasilnya ${m(`${f('1', '&minus;4')} = &minus;${f('1', '4')}`)}.`
+          }
+        ],
+
+        /* SOAL 22 */
+        [
+          {
+            topic: 'Garis Singgung Lingkaran (Soal 22)',
+            q: `Diketahui persamaan lingkaran ${m(`<var>L</var> &equiv; <var>x</var><sup>2</sup> + <var>y</var><sup>2</sup> &minus; 4<var>x</var> &minus; 13 = 0`)} dan titik ${m(`(3, 4)`)} terletak pada lingkaran tersebut. Berikan nilai Benar (B) atau Salah (S) secara berurutan untuk setiap pernyataan berikut:<div class="bs-table-wrap"><table class="bs-table"><thead><tr><th>No.</th><th>Pernyataan</th></tr></thead><tbody><tr><td>1</td><td>Persamaan garis singgung yang melalui titik ${m(`(3, 4)`)} adalah ${m(`<var>x</var> + 4<var>y</var> &minus; 19 = 0`)}.</td></tr><tr><td>2</td><td>Persamaan garis yang tegak lurus dengan garis singgungnya dan melalui titik ${m(`(3, 4)`)} adalah ${m(`<var>y</var> = 4<var>x</var> + 8`)}.</td></tr><tr><td>3</td><td>Persamaan garis yang sejajar dengan garis singgungnya dan melalui titik ${m(`(1, &minus;4)`)} adalah ${m(`4<var>y</var> + <var>x</var> + 15 = 0`)}.</td></tr></tbody></table></div>Susunan yang benar adalah ....`,
+            options: [
+              `BSB`,
+              `BBB`,
+              `SSS`,
+              `SBS`,
+              `BBS`
+            ],
+            k: encodeKey(0),
+            formula: m(`Garis singgung di (<var>x</var><sub>1</sub>, <var>y</var><sub>1</sub>): <var>x</var><sub>1</sub><var>x</var> + <var>y</var><sub>1</sub><var>y</var> + ${f('<var>A</var>', '2')}(<var>x</var> + <var>x</var><sub>1</sub>) + <var>C</var> = 0`),
+            steps: `<strong>1 (Benar):</strong> ${m(`3<var>x</var> + 4<var>y</var> &minus; 2(<var>x</var> + 3) &minus; 13 = 0 &rArr; <var>x</var> + 4<var>y</var> &minus; 19 = 0`)}.<br/><strong>2 (Salah):</strong> Gradien garis singgung ${m(`&minus;${f('1', '4')}`)} &rArr; ${m(`<var>m</var><sub>&perp;</sub> = 4`)}, sehingga ${m(`<var>y</var> &minus; 4 = 4(<var>x</var> &minus; 3) &rArr; <var>y</var> = 4<var>x</var> &minus; 8`)} (bukan ${m(`+ 8`)}).<br/><strong>3 (Benar):</strong> Sejajar melalui ${m(`(1, &minus;4)`)}: ${m(`<var>x</var> + 4<var>y</var> = 1 + 4(&minus;4) = &minus;15 &rArr; 4<var>y</var> + <var>x</var> + 15 = 0`)}.`
+          }
+        ],
+
+        /* SOAL 23 */
+        [
+          {
+            topic: 'Hiperbola Pusat (0,0) (Soal 23)',
+            q: `Diketahui hiperbola dengan persamaan ${m(`3<var>y</var><sup>2</sup> &minus; 4<var>x</var><sup>2</sup> &minus; 144 = 0`)} berpusat di ${m(`<var>O</var>(0, 0)`)} serta memiliki titik fokus (${m(`<var>F</var><sub>1</sub>`)} dan ${m(`<var>F</var><sub>2</sub>`)}), dan titik puncak (${m(`<var>A</var>`)} dan ${m(`<var>B</var>`)}). Perhatikan pernyataan berikut:<div class="statement-list"><div class="statement-row"><span class="statement-roman">I.</span><span>Persamaan garis direktrisnya adalah ${m(`<var>y</var> = ${f('8', '7')}${sqrt('21')}`)} dan ${m(`<var>y</var> = &minus;${f('8', '7')}${sqrt('21')}`)}.</span></div><div class="statement-row"><span class="statement-roman">II.</span><span>Titik ${m(`<var>F</var><sub>1</sub>(0, 2${sqrt('21')})`)} dan ${m(`<var>F</var><sub>2</sub>(0, &minus;2${sqrt('21')})`)} serta titik ${m(`<var>A</var>(0, 4${sqrt('3')})`)} dan ${m(`<var>B</var>(0, &minus;4${sqrt('3')})`)}.</span></div><div class="statement-row"><span class="statement-roman">III.</span><span>Panjang sumbu nyata ${m(`<var>AB</var> = 8${sqrt('3')}`)} dan sumbu imajiner ${m(`<var>CD</var> = 12`)}.</span></div><div class="statement-row"><span class="statement-roman">IV.</span><span>Asimtotnya adalah ${m(`<var>y</var> = ${f(`2${sqrt('3')}`, '2')}<var>x</var>`)} atau ${m(`<var>y</var> = &minus;${f(`2${sqrt('3')}`, '2')}<var>x</var>`)}.</span></div><div class="statement-row"><span class="statement-roman">V.</span><span>Panjang latus rectum ${m(`<var>LR</var> = 6${sqrt('3')}`)} dan nilai eksentrisitas hiperbolanya adalah ${m(`${f('1', '2')}${sqrt('7')}`)}.</span></div></div><br/>Pernyataan-pernyataan tersebut yang benar adalah ....`,
+            options: [
+              `I, II, dan III`,
+              `I, III, dan V`,
+              `II, IV, dan V`,
+              `I dan IV`,
+              `II dan V`
+            ],
+            k: encodeKey(0),
+            formula: m(`${f('<var>y</var><sup>2</sup>', '48')} &minus; ${f('<var>x</var><sup>2</sup>', '36')} = 1 &nbsp;|&nbsp; <var>a</var> = 4${sqrt('3')}, <var>b</var> = 6, <var>c</var> = 2${sqrt('21')}`),
+            steps: `<strong>I Benar:</strong> ${m(`<var>y</var> = &plusmn;${f('<var>a</var><sup>2</sup>', '<var>c</var>')} = &plusmn;${f('48', `2${sqrt('21')}`)} = &plusmn;${f('8', '7')}${sqrt('21')}`)}. <strong>II Benar:</strong> Fokus ${m(`(0, &plusmn;2${sqrt('21')})`)} dan puncak ${m(`(0, &plusmn;4${sqrt('3')})`)}. <strong>III Benar:</strong> ${m(`2<var>a</var> = 8${sqrt('3')}`)} dan ${m(`2<var>b</var> = 12`)}. <strong>IV Salah:</strong> Asimtot seharusnya ${m(`<var>y</var> = &plusmn;${f(`2${sqrt('3')}`, '3')}<var>x</var>`)}. Jadi pasangan opsi yang tepat adalah <strong>I, II, dan III</strong>.`
+          }
+        ],
+
+        /* SOAL 24 */
+        [
+          {
+            topic: 'Turunan Hasil Bagi Trigonometri (Soal 24)',
+            q: `Turunan pertama dari ${m(`<var>f</var>(<var>x</var>) = ${f('sin 2<var>x</var>', '3 &minus; 2<var>x</var>')}`)} adalah ....`,
+            options: [
+              m(f('(6 &minus; 4<var>x</var>)cos 2<var>x</var> + 2sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
+              m(f('(6 &minus; 4<var>x</var>)cos 2<var>x</var> &minus; 2sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
+              m(f('(6 &minus; 4<var>x</var>)sin 2<var>x</var> + 2cos 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
+              m(f('(6 &minus; 4<var>x</var>)sin 2<var>x</var> &minus; 2sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')),
+              m(f('(6 &minus; 4<var>x</var>)sin 2<var>x</var> + 2sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>'))
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>f</var>'(<var>x</var>) = ${f("<var>u</var>'<var>v</var> &minus; <var>uv</var>'", '<var>v</var><sup>2</sup>')}`),
+            steps: `Dengan ${m(`<var>u</var> = sin 2<var>x</var> (<var>u</var>' = 2cos 2<var>x</var>)`)} dan ${m(`<var>v</var> = 3 &minus; 2<var>x</var> (<var>v</var>' = &minus;2)`)}, diperoleh ${m(`<var>f</var>'(<var>x</var>) = ${f('2cos 2<var>x</var>(3 &minus; 2<var>x</var>) &minus; sin 2<var>x</var>(&minus;2)', '(3 &minus; 2<var>x</var>)<sup>2</sup>')} = ${f('(6 &minus; 4<var>x</var>)cos 2<var>x</var> + 2sin 2<var>x</var>', '(3 &minus; 2<var>x</var>)<sup>2</sup>')}`)}.`
+          }
+        ],
+
+        /* SOAL 25 */
+        [
+          {
+            topic: 'Aplikasi Turunan Keuntungan Maksimum (Soal 25)',
+            q: `Biaya untuk memproduksi ${m(`<var>x</var>`)} bungkus keripik tempe adalah ${m(`(${f('1', '4')}<var>x</var><sup>2</sup> + 25<var>x</var> + 25)`)} ribu rupiah. Jika setiap bungkus keripik dijual dengan harga ${m(`(55 &minus; ${f('1', '2')}<var>x</var>)`)} ribu rupiah, maka keuntungan maksimum yang dapat diperoleh adalah ....`,
+            options: [
+              `Rp. 275.000,00`,
+              `Rp. 225.000,00`,
+              `Rp. 375.000,00`,
+              `Rp. 400.000,00`,
+              `Rp. 425.000,00`
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>U</var>(<var>x</var>) = <var>x</var> &middot; Harga &minus; Biaya &nbsp;|&nbsp; Syarat maksimum: <var>U</var>'(<var>x</var>) = 0`),
+            steps: m(`<var>U</var>(<var>x</var>) = <var>x</var>(55 &minus; ${f('1', '2')}<var>x</var>) &minus; (${f('1', '4')}<var>x</var><sup>2</sup> + 25<var>x</var> + 25) = &minus;${f('3', '4')}<var>x</var><sup>2</sup> + 30<var>x</var> &minus; 25. Maksimum saat <var>U</var>'(<var>x</var>) = &minus;${f('3', '2')}<var>x</var> + 30 = 0 &rArr; <var>x</var> = 20, sehingga <var>U</var>(20) = 275 ribu = Rp. 275.000,00.`)
+          }
+        ],
+
+        /* SOAL 26 */
+        [
+          {
+            topic: 'Turunan Perkalian Trigonometri (Soal 26)',
+            q: `Diketahui ${m(`<var>f</var>(<var>x</var>) = (1 + sin <var>x</var>)<sup>2</sup> (1 + cos <var>x</var>)<sup>4</sup>`)} dan ${m(`<var>f</var>'(<var>x</var>)`)} adalah turunan pertama ${m(`<var>f</var>(<var>x</var>)`)}. Nilai dari ${m(`<var>f</var>'(${f('&pi;', '2')})`)} adalah ....`,
+            options: [
+              m(`&minus;16`),
+              m(`&minus;20`),
+              m(`&minus;12`),
+              m(`&minus;8`),
+              m(`&minus;4`)
+            ],
+            k: encodeKey(0),
+            formula: m(`(<var>u</var> &middot; <var>v</var>)' = <var>u</var>'<var>v</var> + <var>uv</var>'`),
+            steps: `Turunkan: ${m(`<var>f</var>'(<var>x</var>) = 2(1 + sin <var>x</var>)cos <var>x</var>(1 + cos <var>x</var>)<sup>4</sup> + (1 + sin <var>x</var>)<sup>2</sup> &middot; 4(1 + cos <var>x</var>)<sup>3</sup>(&minus;sin <var>x</var>)`)}. Substitusi ${m(`<var>x</var> = ${f('&pi;', '2')}`)} (${m(`sin ${f('&pi;', '2')} = 1`)}, ${m(`cos ${f('&pi;', '2')} = 0`)}): ${m(`<var>f</var>'(${f('&pi;', '2')}) = 0 + (2)<sup>2</sup> &middot; 4(1)<sup>3</sup>(&minus;1) = &minus;16`)}.`
+          }
+        ],
+
+        /* SOAL 27 */
+        [
+          {
+            topic: 'Turunan Komposisi Aljabar (Soal 27)',
+            q: `Jika ${m(`<var>f</var>(<var>x</var>) = 4(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>5</sup>`)}, maka ${m(`<var>f</var>'(<var>x</var>)`)} adalah ....`,
+            options: [
+              m(`20(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>4</sup>(2<var>x</var> + 3)`),
+              m(`(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>4</sup>(2<var>x</var> + 3)`),
+              m(`4(5<var>x</var><sup>2</sup> + 15<var>x</var>)<sup>4</sup>`),
+              m(`20(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>5</sup>`),
+              m(`20<var>x</var><sup>3</sup> &minus; 16<var>x</var><sup>2</sup> + 15<var>x</var> + 10`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Aturan rantai: [<var>a</var>(<var>u</var>)<sup><var>n</var></sup>]' = <var>a</var> &middot; <var>n</var> &middot; (<var>u</var>)<sup><var>n</var>&minus;1</sup> &middot; <var>u</var>'`),
+            steps: m(`<var>f</var>'(<var>x</var>) = 4 &middot; 5(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>4</sup>(2<var>x</var> + 3) = 20(<var>x</var><sup>2</sup> + 3<var>x</var>)<sup>4</sup>(2<var>x</var> + 3).`)
+          }
+        ],
+
+        /* SOAL 28 */
+        [
+          {
+            topic: 'Garis Singgung Kurva Trigonometri (Soal 28)',
+            q: `Persamaan garis singgung kurva ${m(`<var>y</var> = <var>f</var>(<var>x</var>) = cos(2<var>x</var> &minus; ${f('&pi;', '3')})`)} di titik ${m(`(${f('&pi;', '4')}, ${f('1', '2')}${sqrt('3')})`)} adalah ....`,
+            options: [
+              m(`<var>y</var> = &minus;<var>x</var> + ${f('1', '4')}&pi; + ${f('1', '2')}${sqrt('3')}`),
+              m(`<var>y</var> = <var>x</var> &minus; ${f('1', '4')}&pi; + ${f('1', '2')}${sqrt('3')}`),
+              m(`<var>y</var> = <var>x</var> &minus; ${f('1', '4')}&pi; &minus; ${f('1', '2')}${sqrt('3')}`),
+              m(`<var>y</var> = ${f('1', '2')}<var>x</var> &minus; ${f('1', '8')}&pi; + ${f('1', '2')}${sqrt('3')}`),
+              m(`<var>y</var> = &minus;<var>x</var> + ${f('1', '4')}&pi; &minus; ${f('1', '2')}${sqrt('3')}`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>m</var> = <var>f</var>'(${f('&pi;', '4')}) &nbsp;|&nbsp; <var>y</var> &minus; <var>y</var><sub>1</sub> = <var>m</var>(<var>x</var> &minus; <var>x</var><sub>1</sub>)`),
+            steps: `Gradien: ${m(`<var>m</var> = &minus;2sin(2(${f('&pi;', '4')}) &minus; ${f('&pi;', '3')}) = &minus;2sin(${f('&pi;', '6')}) = &minus;1`)}. Persamaan garis singgung: ${m(`<var>y</var> &minus; ${f('1', '2')}${sqrt('3')} = &minus;1(<var>x</var> &minus; ${f('&pi;', '4')}) &rArr; <var>y</var> = &minus;<var>x</var> + ${f('1', '4')}&pi; + ${f('1', '2')}${sqrt('3')}`)}.`
+          }
+        ],
+
+        /* SOAL 29 */
+        [
+          {
+            topic: 'Limit Tak Hingga Bervariabel (Soal 29)',
+            q: `Diketahui ${m(`${lim('&infin;')} &nbsp;${sqrt('64<var>x</var><sup>2</sup> + <var>ax</var> + 7')} &minus; 8<var>x</var> + <var>b</var> = ${f('3', '2')}`)}. Jika ${m(`<var>a</var>`)} dan ${m(`<var>b</var>`)} bilangan bulat positif, maka nilai ${m(`<var>a</var> + <var>b</var>`)} adalah ....`,
+            options: [
+              m(`9`),
+              m(`7`),
+              m(`8`),
+              m(`10`),
+              m(`6`)
+            ],
+            k: encodeKey(0),
+            formula: m(`${lim('&infin;')} &nbsp;(${sqrt('<var>px</var><sup>2</sup> + <var>qx</var> + <var>r</var>')} &minus; ${sqrt('<var>px</var><sup>2</sup> + <var>sx</var> + <var>t</var>')}) = ${f('<var>q</var> &minus; <var>s</var>', `2${sqrt('<var>p</var>')}`)}`),
+            steps: `Tulis ${m(`&minus;8<var>x</var> + <var>b</var> = &minus;(8<var>x</var> &minus; <var>b</var>)`)}. Hasil limitnya ${m(`${f('<var>a</var>', `2${sqrt('64')}`)} + <var>b</var> = ${f('3', '2')} &rArr; <var>a</var> + 16<var>b</var> = 24`)}. Karena ${m(`<var>a</var>, <var>b</var>`)} bulat positif, satu-satunya solusi adalah ${m(`<var>b</var> = 1`)} dan ${m(`<var>a</var> = 8`)}, sehingga ${m(`<var>a</var> + <var>b</var> = 9`)}.`
+          }
+        ],
+
+        /* SOAL 30 */
+        [
+          {
+            topic: 'Titik Belok Fungsi Trigonometri (Soal 30)',
+            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = 5cos <var>x</var> + 5sin <var>x</var>`)} dengan ${m(`0 &lt; <var>x</var> &lt; 2&pi;`)}. Koordinat titik belok fungsi tersebut adalah ....`,
+            options: [
+              m(`(${f('3&pi;', '4')}, 0) dan (${f('7&pi;', '4')}, 0)`),
+              m(`(${f('3&pi;', '4')}, 0) dan (${f('5&pi;', '4')}, 0)`),
+              m(`(${f('5&pi;', '4')}, 0)`),
+              m(`(${f('7&pi;', '4')}, 0)`),
+              m(`(${f('3&pi;', '4')}, 0)`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Syarat titik belok kurva: <var>f</var>''(<var>x</var>) = 0`),
+            steps: m(`<var>f</var>''(<var>x</var>) = &minus;5cos <var>x</var> &minus; 5sin <var>x</var> = 0 &rArr; tan <var>x</var> = &minus;1 &rArr; <var>x</var> = ${f('3&pi;', '4')} dan <var>x</var> = ${f('7&pi;', '4')}. Substitusi ke <var>f</var>(<var>x</var>) menghasilkan <var>y</var> = 0, sehingga titik beloknya (${f('3&pi;', '4')}, 0) dan (${f('7&pi;', '4')}, 0).`)
+          }
+        ],
+
+        /* SOAL 31 */
+        [
+          {
+            topic: 'Garis Singgung Sejajar Garis (Soal 31)',
+            q: `Diketahui kurva ${m(`<var>f</var>(<var>x</var>) = <var>x</var><sup>2</sup> &minus; 3<var>x</var> &minus; 2`)}. Persamaan garis singgung kurva tersebut yang sejajar dengan garis ${m(`<var>y</var> = 5<var>x</var> &minus; 1`)} adalah ....`,
+            options: [
+              m(`<var>y</var> = 5<var>x</var> &minus; 18`),
+              m(`<var>y</var> = ${f('1', '5')}<var>x</var> + 3`),
+              m(`<var>y</var> = 5<var>x</var> + 12`),
+              m(`<var>y</var> = ${f('1', '5')}<var>x</var> &minus; 16`),
+              m(`<var>y</var> = 5<var>x</var> &minus; 6`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Sejajar &rArr; <var>m</var> = <var>f</var>'(<var>x</var><sub>1</sub>) = 5`),
+            steps: `Dari ${m(`<var>f</var>'(<var>x</var>) = 2<var>x</var> &minus; 3 = 5 &rArr; <var>x</var> = 4`)} dan ${m(`<var>y</var> = f(4) = 2`)}. Persamaan garis singgung: ${m(`<var>y</var> &minus; 2 = 5(<var>x</var> &minus; 4) &rArr; <var>y</var> = 5<var>x</var> &minus; 18`)}.`
+          }
+        ],
+
+        /* SOAL 32 */
+        [
+          {
+            topic: 'Garis Normal Kurva Trigonometri (Soal 32)',
+            q: `Kurva ${m(`<var>y</var> = tan<sup>2</sup><var>x</var> &minus; (1 + ${sqrt('3')})tan <var>x</var> + ${sqrt('3')}`)} dengan absis ${m(`<var>x</var> = ${f('&pi;', '3')}`)}. Persamaan garis normalnya adalah ....`,
+            options: [
+              m(`<var>y</var> = ${f('&minus;1', `(4${sqrt('3')} &minus; 4)`)}(<var>x</var> &minus; ${f('&pi;', '3')})`),
+              m(`<var>y</var> = (4${sqrt('3')} + 4)(<var>x</var> + ${f('&pi;', '3')})`),
+              m(`<var>y</var> = (4${sqrt('3')} &minus; 4)(<var>x</var> + ${f('&pi;', '3')})`),
+              m(`<var>y</var> = ${f('&minus;1', `(4${sqrt('3')} &minus; 4)`)}(<var>x</var> + ${f('&pi;', '3')})`),
+              m(`<var>y</var> = (4${sqrt('3')} &minus; 4)(<var>x</var> &minus; ${f('&pi;', '3')})`)
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>m</var><sub>normal</sub> = &minus;${f('1', "<var>y</var>'(<var>x</var><sub>1</sub>)")}`),
+            steps: `Untuk ${m(`<var>x</var> = ${f('&pi;', '3')}`)}: ${m(`<var>y</var> = (${sqrt('3')})<sup>2</sup> &minus; (1 + ${sqrt('3')})${sqrt('3')} + ${sqrt('3')} = 0`)} (titik ${m(`(${f('&pi;', '3')}, 0)`)}). Turunan ${m(`<var>y</var>'(${f('&pi;', '3')}) = 2(${sqrt('3')})(4) &minus; (1 + ${sqrt('3')})(4) = 4${sqrt('3')} &minus; 4`)}, sehingga ${m(`<var>m</var><sub>n</sub> = ${f('&minus;1', `4${sqrt('3')} &minus; 4`)}`)}. Persamaan garis normal: ${m(`<var>y</var> = ${f('&minus;1', `(4${sqrt('3')} &minus; 4)`)}(<var>x</var> &minus; ${f('&pi;', '3')})`)}.`
+          }
+        ],
+
+        /* SOAL 33 */
+        [
+          {
+            topic: 'Interval Fungsi Naik Aljabar (Soal 33)',
+            q: `Fungsi ${m(`<var>f</var>(<var>x</var>) = <var>x</var><sup>3</sup> &minus; 9<var>x</var><sup>2</sup> + 24<var>x</var> &minus; 12`)} <strong>naik</strong> dalam interval ....`,
+            options: [
+              m(`<var>x</var> &lt; 2 atau <var>x</var> &gt; 4`),
+              m(`&minus;2 &lt; <var>x</var> &lt; 4`),
+              m(`2 &lt; <var>x</var> &lt; 4`),
+              m(`&minus;4 &lt; <var>x</var> &lt; 2`),
+              m(`<var>x</var> &lt; &minus;2 atau <var>x</var> &gt; 4`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Syarat fungsi naik: <var>f</var>'(<var>x</var>) &gt; 0`),
+            steps: m(`<var>f</var>'(<var>x</var>) = 3<var>x</var><sup>2</sup> &minus; 18<var>x</var> + 24 &gt; 0 &rArr; (<var>x</var> &minus; 2)(<var>x</var> &minus; 4) &gt; 0 &rArr; <var>x</var> &lt; 2 atau <var>x</var> &gt; 4.`)
+          }
+        ],
+
+        /* SOAL 34 */
+        [
+          {
+            topic: 'Interval Fungsi Naik Trigonometri (Soal 34)',
+            q: `Fungsi ${m(`<var>f</var>(<var>x</var>) = cos(<var>x</var> + ${f('&pi;', '2')})`)} dengan ${m(`0 &lt; <var>x</var> &lt; 2&pi;`)} akan <strong>naik</strong> pada interval ....`,
+            options: [
+              m(`${f('&pi;', '2')} &lt; <var>x</var> &lt; ${f('3&pi;', '2')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '2')}`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '2')} atau ${f('5&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`${f('3&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`0 &lt; <var>x</var> &lt; &pi; atau ${f('3&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Syarat fungsi naik: <var>f</var>'(<var>x</var>) &gt; 0`),
+            steps: m(`<var>f</var>'(<var>x</var>) = &minus;sin(<var>x</var> + ${f('&pi;', '2')}) = &minus;cos <var>x</var> &gt; 0 &rArr; cos <var>x</var> &lt; 0. Pada 0 &lt; <var>x</var> &lt; 2&pi;, cos <var>x</var> bernilai negatif di kuadran II dan III, yaitu ${f('&pi;', '2')} &lt; <var>x</var> &lt; ${f('3&pi;', '2')}.`)
+          }
+        ],
+
+        /* SOAL 35 */
+        [
+          {
+            topic: 'Limit Tak Hingga Trigonometri (Soal 35)',
+            q: `Nilai dari ${m(`${lim('&infin;')} ${f(`2<var>x</var><sup>2</sup>tan(${f('1', '<var>x</var>')}) &minus; <var>x</var>sin(${f('1', '<var>x</var>')}) + ${f('1', '<var>x</var>')}`, `<var>x</var>cos(${f('2', '<var>x</var>')})`)}`)} = ....`,
+            options: [
+              m(`2`),
+              m(`1`),
+              m(`3`),
+              m(f('1', '2')),
+              m(f('3', '2'))
+            ],
+            k: encodeKey(0),
+            formula: m(`Misal <var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0 &nbsp;|&nbsp; ${limVar('y', '0')} ${f('tan <var>y</var>', '<var>y</var>')} = 1`),
+            steps: `Dengan substitusi ${m(`<var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0`)}: ${m(`${limVar('y', '0')} ${f(`2(${f('tan <var>y</var>', '<var>y</var>')}) &minus; sin <var>y</var> + <var>y</var><sup>2</sup>`, 'cos(2<var>y</var>)')} = ${f('2(1) &minus; 0 + 0', '1')} = 2`)}.`
+          }
+        ],
+
+        /* SOAL 36 */
+        [
+          {
+            topic: 'Limit Aljabar Akar Sekawan (Soal 36)',
+            q: `Hasil dari ${m(`${lim('3')} ${f('<var>x</var><sup>2</sup> &minus; 7<var>x</var> + 12', `${sqrt('2<var>x</var> + 2')} &minus; ${sqrt('3<var>x</var> &minus; 1')}`)}`)} adalah ....`,
+            options: [
+              m(`4${sqrt('2')}`),
+              m(sqrt('2')),
+              m(`2${sqrt('2')}`),
+              m(`3${sqrt('2')}`),
+              m(`5${sqrt('2')}`)
+            ],
+            k: encodeKey(0),
+            formula: m(`(${sqrt('<var>u</var>')} &minus; ${sqrt('<var>v</var>')})(${sqrt('<var>u</var>')} + ${sqrt('<var>v</var>')}) = <var>u</var> &minus; <var>v</var>`),
+            steps: `Kalikan akar sekawan penyebut: ${m(`${lim('3')} ${f(`(<var>x</var> &minus; 3)(<var>x</var> &minus; 4)(${sqrt('2<var>x</var> + 2')} + ${sqrt('3<var>x</var> &minus; 1')})`, '&minus;(<var>x</var> &minus; 3)')} = ${f(`(&minus;1)(2${sqrt('2')} + 2${sqrt('2')})`, '&minus;1')} = 4${sqrt('2')}`)}.`
+          }
+        ],
+
+        /* SOAL 37 */
+        [
+          {
+            topic: 'Kecekungan Kurva Trigonometri (Soal 37)',
+            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = sin <var>x</var> &minus; cos <var>x</var>`)} dengan ${m(`0 &le; <var>x</var> &le; 2&pi;`)}. Interval di mana kurva <strong>cekung atas</strong> adalah ....`,
+            options: [
+              m(`0 &le; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('5&pi;', '4')} &lt; <var>x</var> &le; 2&pi;`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '4')}`),
+              m(`${f('5&pi;', '4')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`0 &lt; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('3&pi;', '2')} &lt; <var>x</var> &lt; 2&pi;`),
+              m(`${f('5&pi;', '4')} &lt; <var>x</var> &lt; 2`)
+            ],
+            k: encodeKey(0),
+            formula: m(`Syarat kurva cekung atas: <var>f</var>''(<var>x</var>) &gt; 0`),
+            steps: m(`<var>f</var>''(<var>x</var>) = &minus;sin <var>x</var> + cos <var>x</var> &gt; 0 &rArr; cos <var>x</var> &gt; sin <var>x</var>, yang dipenuhi pada interval 0 &le; <var>x</var> &lt; ${f('&pi;', '4')} atau ${f('5&pi;', '4')} &lt; <var>x</var> &le; 2&pi;.`)
+          }
+        ],
+
+        /* SOAL 38 */
+        [
+          {
+            topic: 'Unsur-Unsur Parabola (Soal 38)',
+            q: `Diketahui parabola dengan persamaan ${m(`<var>x</var><sup>2</sup> + 6<var>x</var> + 12<var>y</var> &minus; 15 = 0`)} berpuncak di ${m(`<var>P</var>(<var>a</var>, <var>b</var>)`)} serta memiliki titik fokus ${m(`<var>F</var>`)}. Berikan nilai Benar (B) atau Salah (S) secara berurutan untuk setiap pernyataan berikut:<div class="bs-table-wrap"><table class="bs-table"><thead><tr><th>No.</th><th>Pernyataan</th></tr></thead><tbody><tr><td>1</td><td>Persamaan garis direktriksnya adalah ${m(`<var>y</var> &minus; 5 = 0`)}.</td></tr><tr><td>2</td><td>Panjang latus rectum ${m(`<var>LR</var> = 12`)} dan sumbu simetri ${m(`<var>x</var> + 3 = 0`)}.</td></tr><tr><td>3</td><td>Titik ${m(`<var>F</var>(&minus;3, &minus;1)`)} dan titik ${m(`<var>P</var>(&minus;3, 2)`)}.</td></tr></tbody></table></div>Susunan yang benar adalah ....`,
+            options: [
+              `BBB`,
+              `SSS`,
+              `BBS`,
+              `BSB`,
+              `SBB`
+            ],
+            k: encodeKey(0),
+            formula: m(`(<var>x</var> &minus; <var>a</var>)<sup>2</sup> = 4<var>p</var>(<var>y</var> &minus; <var>b</var>) &nbsp;|&nbsp; Fokus (<var>a</var>, <var>b</var> + <var>p</var>) &nbsp;|&nbsp; Direktris <var>y</var> = <var>b</var> &minus; <var>p</var>`),
+            steps: `Ubah ke bentuk baku: ${m(`(<var>x</var> + 3)<sup>2</sup> = &minus;12(<var>y</var> &minus; 2)`)}, sehingga puncak ${m(`<var>P</var>(&minus;3, 2)`)} dan ${m(`4<var>p</var> = &minus;12 &rArr; <var>p</var> = &minus;3`)}.<br/><strong>1 (Benar):</strong> Direktris ${m(`<var>y</var> = 2 &minus; (&minus;3) = 5 &rArr; <var>y</var> &minus; 5 = 0`)}.<br/><strong>2 (Benar):</strong> ${m(`<var>LR</var> = |&minus;12| = 12`)} dan sumbu simetri ${m(`<var>x</var> = &minus;3 &rArr; <var>x</var> + 3 = 0`)}.<br/><strong>3 (Benar):</strong> Fokus ${m(`<var>F</var>(&minus;3, 2 &minus; 3) = (&minus;3, &minus;1)`)} dan puncak ${m(`<var>P</var>(&minus;3, 2)`)}.`
+          }
+        ],
+
+        /* SOAL 39 */
+        [
+          {
+            topic: 'Turunan Fungsi Aljabar (Soal 39)',
+            q: `Jika ${m(`<var>f</var>(<var>x</var>) = (3<var>x</var> &minus; 4)<sup>3</sup>(6<var>x</var> &minus; 8)`)}, maka ${m(`<var>f</var>'(<var>x</var>)`)} adalah ....`,
+            options: [
+              m(`24(3<var>x</var> &minus; 4)<sup>3</sup>`),
+              m(`8(3<var>x</var> &minus; 4)<sup>3</sup>`),
+              m(`24(3<var>x</var> &minus; 4)<sup>2</sup>`),
+              m(`8(3<var>x</var> &minus; 4)<sup>2</sup>`),
+              m(`8(3<var>x</var> &minus; 4)<sup>5</sup>`)
+            ],
+            k: encodeKey(0),
+            formula: m(`(6<var>x</var> &minus; 8) = 2(3<var>x</var> &minus; 4) &nbsp;|&nbsp; [<var>a</var><var>u</var><sup><var>n</var></sup>]' = <var>a</var> &middot; <var>n</var> &middot; <var>u</var><sup><var>n</var>&minus;1</sup> &middot; <var>u</var>'`),
+            steps: `Sederhanakan dulu: ${m(`<var>f</var>(<var>x</var>) = (3<var>x</var> &minus; 4)<sup>3</sup> &middot; 2(3<var>x</var> &minus; 4) = 2(3<var>x</var> &minus; 4)<sup>4</sup>`)}. Turunannya: ${m(`<var>f</var>'(<var>x</var>) = 2 &middot; 4(3<var>x</var> &minus; 4)<sup>3</sup> &middot; 3 = 24(3<var>x</var> &minus; 4)<sup>3</sup>`)}.`
+          }
+        ],
+
+        /* SOAL 40 */
+        [
+          {
+            topic: 'Limit Tak Hingga Trigonometri (Soal 40)',
+            q: `Hasil dari ${m(`${lim('&infin;')} ${f(`sin(${f('3', '<var>x</var>')})`, `(1 &minus; cos(${f('2', '<var>x</var>')}))<var>x</var><sup>2</sup> sin(${f('1', '<var>x</var>')})`)}`)} adalah ...`,
+            options: [
+              m(f('3', '2')),
+              m(`1`),
+              m(`2`),
+              m(`3`),
+              m(f('1', '2'))
+            ],
+            k: encodeKey(0),
+            formula: m(`Misal <var>y</var> = ${f('1', '<var>x</var>')} &rarr; 0 &nbsp;|&nbsp; 1 &minus; cos 2<var>y</var> = 2sin<sup>2</sup><var>y</var>`),
+            steps: `Misalkan ${m(`<var>y</var> = ${f('1', '<var>x</var>')}`)} (${m(`<var>y</var> &rarr; 0`)}): ${m(`${limVar('y', '0')} ${f('<var>y</var><sup>2</sup> sin(3<var>y</var>)', '2sin<sup>2</sup>(<var>y</var>) sin(<var>y</var>)')} = ${f('3', '2 &middot; 1<sup>2</sup> &middot; 1')} = ${f('3', '2')}`)}.`
           }
         ]
       ];
@@ -2408,8 +2334,7 @@
         return arr;
       }
 
-      // Acak urutan ANTAR-KELOMPOK kisi-kisi (soal dalam 1 kelompok tetap berurutan)
-      // serta acak susunan pilihan jawaban PG (A-E) pada setiap soal
+      // Acak urutan soal serta susunan pilihan jawaban PG (A-E) pada setiap soal
       function prepareQuizData(groups) {
         const shuffledGroups = shuffleArray(groups);
         const flattenedQuestions = [];
