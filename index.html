@@ -1317,7 +1317,7 @@
         </div>
         <div class="brand-text">
           <h1>Latihan Matematika Lanjut XII</h1>
-          <p>39 Soal PSAS Matematika TL1 (No. 1&ndash;40, tanpa No. 12) &bull; Acak Soal &amp; Opsi PG</p>
+          <p>40 Soal PSAS Matematika Lanjut</p>
         </div>
       </div>
 
@@ -1816,7 +1816,23 @@
             steps: `Pusat ${m(`<var>P</var>(3, &minus;1)`)} dan ${m(`<var>r</var> = ${sqrt('9 + 1 + 15')} = 5`)}. Substitusi ${m(`<var>A</var>(<var>p</var>, 3)`)}: ${m(`<var>p</var><sup>2</sup> &minus; 6<var>p</var> = 0 &rArr; <var>p</var> = 6`)}. Substitusi ${m(`<var>B</var>(0, <var>q</var>)`)}: ${m(`<var>q</var><sup>2</sup> + 2<var>q</var> &minus; 15 = 0 &rArr; <var>q</var> = &minus;5`)}. Dengan ${m(`<var>c</var> = &minus;15`)}: ${m(`<var>P</var> = &minus;5(2) &minus; (6 &times; (&minus;15)) = 80`)} dan ${m(`<var>Q</var> = &minus;15(&minus;4) &minus; (&minus;5 &times; 5) = 85`)}, sehingga ${m(`<var>P</var> &lt; <var>Q</var>`)}.`
           }
         ],
-
+/* SOAL 12 */
+        [
+          {
+            topic: 'Turunan Hasil Bagi Aljabar (Soal 12)',
+            q: `Diketahui fungsi ${m(`<var>f</var>(<var>x</var>) = ${f('(<var>3x</var> &minus; 4)<sup>2</sup>', '4<var>x</var> &minus; 3')}`)}. Turunan pertama fungsi tersebut adalah ${m(`<var>f</var>'(<var>x</var>) =`)} ....`,
+            options: [
+              m(f('2(3<var>x</var> &minus; 4)(6<var>x</var> &minus; 1)', '(4<var>x</var> &minus; 3)<sup>2</sup>')),
+              m(f('4(3<var>x</var> &minus; 4)(2<var>x</var> + 3)', '(4<var>x</var> &minus; 3)<sup>2</sup>')),
+              m(f('3(3<var>x</var> &minus; 4)(2<var>x</var> + 2)', '(4<var>x</var> &minus; 3)<sup>2</sup>')),
+              m(f('2(3<var>x</var> &minus; 4)(6<var>x</var> + 1)', '(4<var>x</var> &minus; 3)<sup>2</sup>')),
+              m(f('4(3<var>x</var> &minus; 4)(3<var>x</var> + 2)', '(4<var>x</var> &minus; 3)<sup>2</sup>'))
+            ],
+            k: encodeKey(0),
+            formula: m(`<var>f</var>'(<var>x</var>) = ${f("<var>u</var>'<var>v</var> &minus; <var>uv</var>'", '<var>v</var><sup>2</sup>')}`),
+            steps: `Misal ${m(`<var>u</var> = (3<var>x</var> &minus; 4)<sup>2</sup> &rArr; <var>u</var>' = 6(3<var>x</var> &minus; 4)`)} dan ${m(`<var>v</var> = 4<var>x</var> &minus; 3 &rArr; <var>v</var>' = 4`)}. Maka ${m(`<var>f</var>'(<var>x</var>) = ${f('2(3<var>x</var> &minus; 4)[3(4<var>x</var> &minus; 3) &minus; 2(3<var>x</var> &minus; 4)]', '(4<var>x</var> &minus; 3)<sup>2</sup>')} = ${f('2(3<var>x</var> &minus; 4)(6<var>x</var> &minus; 1)', '(4<var>x</var> &minus; 3)<sup>2</sup>')}`)}.`
+          }
+        ],
         /* SOAL 13 (Nomor 12 tidak ada di daftar) */
         [
           {
